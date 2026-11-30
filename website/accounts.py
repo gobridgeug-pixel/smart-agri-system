@@ -424,7 +424,7 @@ def _render_login_content():
                         except sqlite3.Error:
                             pass
                         set_logged_in(user)
-                        st.rerun()
+                        st.experimental_rerun()
 
 
     st.caption(
