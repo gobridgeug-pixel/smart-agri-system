@@ -3,15 +3,19 @@ from pathlib import Path
 from urllib.parse import quote
 
 
+
 import joblib
 import pandas as pd
 import streamlit as st
 
 
+
 import accounts
 
 
+
 logger = logging.getLogger(__name__)
+
 
 
 
@@ -31,19 +35,23 @@ st.set_page_config(
 
 
 
+
 WEBSITE_DIR = Path(__file__).resolve().parent
 ROOT = WEBSITE_DIR.parent
 IMAGES_DIR = WEBSITE_DIR / "images"
 MODEL_PATH = ROOT / "models" / "crop_model_balanced.pkl"
 
 
+
 DISTRICTS = ["Mukono", "Luweero", "Wakiso"]
+
 
 
 SEASONS = [
     "First rains (Mar-May)",
     "Second rains (Sep-Nov)",
 ]
+
 
 
 SOILS = [
@@ -54,11 +62,13 @@ SOILS = [
 ]
 
 
+
 DRAINAGE = {
     "No, it drains": 3,
     "Sometimes": 2,
     "Yes, for long": 1,
 }
+
 
 
 
@@ -71,23 +81,23 @@ ILLUSTRATIONS = {
             <path d="M10 97H140" stroke="#7B945A" stroke-width="4"/>
             <circle cx="65" cy="27" r="10" fill="#B97B50"/>
             <path d="M48 23H83M56 21L59 11H72L77 21"
-                  stroke="#CDA953" stroke-width="6"
-                  fill="none" stroke-linejoin="round"/>
+                 stroke="#CDA953" stroke-width="6"
+                 fill="none" stroke-linejoin="round"/>
             <path d="M62 40L83 57L72 72L54 59Z" fill="#5B9271"/>
             <path d="M60 65L49 94M73 69L83 94"
-                  stroke="#54708C" stroke-width="9"
-                  stroke-linecap="round"/>
+                 stroke="#54708C" stroke-width="9"
+                 stroke-linecap="round"/>
             <path d="M78 48L96 60L109 52"
-                  stroke="#B97B50" stroke-width="7"
-                  fill="none" stroke-linecap="round"/>
+                 stroke="#B97B50" stroke-width="7"
+                 fill="none" stroke-linecap="round"/>
             <path d="M107 43L123 92"
-                  stroke="#AA8155" stroke-width="5"/>
+                 stroke="#AA8155" stroke-width="5"/>
             <path d="M121 92H137"
-                  stroke="#8A9BA6" stroke-width="6"/>
+                 stroke="#8A9BA6" stroke-width="6"/>
             <path d="M21 95V72
                     M21 82Q6 80 9 69Q21 68 21 82
                     M21 88Q37 85 34 75Q21 76 21 88"
-                  fill="#7BA85A" stroke="#5E914B" stroke-width="2"/>
+                 fill="#7BA85A" stroke="#5E914B" stroke-width="2"/>
         </svg>
     """,
     "technical": """
@@ -189,12 +199,34 @@ ILLUSTRATIONS = {
 
 
 
+
 BASE_CSS = """
 <style>
+[data-testid="stToolbar"] {
+    display: none !important;
+}
+
+[data-testid="stDecoration"] {
+    display: none !important;
+}
+
+#MainMenu {
+    display: none !important;
+}
+
+.stDeployButton {
+    display: none !important;
+}
+
+header [data-testid="stToolbar"] {
+    display: none !important;
+}
+
 .block-container {
     padding-top: 0.8rem;
     padding-bottom: 1.5rem;
 }
+
 
 
 .st-key-home_hero,
@@ -213,6 +245,7 @@ BASE_CSS = """
 }
 
 
+
 .st-key-home_hero h1,
 .st-key-home_hero h2,
 .st-key-home_hero h3,
@@ -223,6 +256,7 @@ BASE_CSS = """
 .st-key-page_banner p {
     color: #F4F8EF;
 }
+
 
 
 .st-key-farmer_intro,
@@ -243,6 +277,7 @@ BASE_CSS = """
 }
 
 
+
 .st-key-farmer_intro,
 .st-key-step_one,
 .st-key-metric_rain {
@@ -251,6 +286,7 @@ BASE_CSS = """
     );
     border-top: 4px solid #65A261;
 }
+
 
 
 .st-key-technical_intro,
@@ -263,6 +299,7 @@ BASE_CSS = """
 }
 
 
+
 .st-key-step_three,
 .st-key-metric_ph {
     background: color-mix(
@@ -272,12 +309,14 @@ BASE_CSS = """
 }
 
 
+
 .st-key-metric_humidity {
     background: color-mix(
         in srgb, #9C79BD 15%, var(--background-color)
     );
     border-top: 4px solid #A488C3;
 }
+
 
 
 .st-key-mode_panel,
@@ -294,6 +333,7 @@ BASE_CSS = """
 }
 
 
+
 .st-key-result_panel {
     background: color-mix(
         in srgb, #69A35F 19%, var(--background-color)
@@ -304,6 +344,7 @@ BASE_CSS = """
     padding: 25px;
     margin-bottom: 20px;
 }
+
 
 
 .st-key-project_note {
@@ -320,10 +361,12 @@ BASE_CSS = """
 }
 
 
+
 .st-key-coverage {
     background: var(--secondary-background-color);
     margin-top: 22px;
 }
+
 
 
 .st-key-slideshow_frame img {
@@ -332,6 +375,7 @@ BASE_CSS = """
     object-fit: cover;
     border-radius: 18px;
 }
+
 
 
 .st-key-farmer_intro::before,
@@ -345,6 +389,7 @@ BASE_CSS = """
     background-position: left center;
     background-size: contain;
 }
+
 
 
 .st-key-step_one::before,
@@ -366,6 +411,7 @@ BASE_CSS = """
 }
 
 
+
 .stButton > button {
     background-color: #2F7D4F;
     color: #FFFFFF;
@@ -375,10 +421,12 @@ BASE_CSS = """
 }
 
 
+
 .stButton > button:hover {
     background-color: #256641;
     color: #FFFFFF;
 }
+
 
 
 @media (max-width: 640px) {
@@ -391,6 +439,7 @@ BASE_CSS = """
     }
 
 
+
     .st-key-slideshow_frame img {
         height: 170px;
     }
@@ -400,7 +449,9 @@ BASE_CSS = """
 
 
 
+
 st.markdown(BASE_CSS, unsafe_allow_html=True)
+
 
 
 
@@ -419,7 +470,9 @@ ILLUSTRATION_TARGETS = {
 
 
 
+
 illustration_rules = []
+
 
 
 for container_key, illustration_name in ILLUSTRATION_TARGETS.items():
@@ -427,10 +480,12 @@ for container_key, illustration_name in ILLUSTRATION_TARGETS.items():
     uri = "data:image/svg+xml," + quote(svg, safe="")
 
 
+
     illustration_rules.append(
         f'.st-key-{container_key}::before '
         f'{{background-image: url("{uri}");}}'
     )
+
 
 
 st.markdown(
@@ -440,8 +495,10 @@ st.markdown(
 
 
 
+
 # The rest of the app is accessible only after login.
 accounts.require_login()
+
 
 
 
@@ -451,10 +508,12 @@ if "page" not in st.session_state:
 
 
 
+
 @st.cache_resource
 def load_model():
     saved_model, columns = joblib.load(MODEL_PATH)
     return saved_model, list(columns)
+
 
 
 
@@ -467,7 +526,9 @@ except Exception:
 
 
 
+
 HAS_DRAINAGE = "drainage_score" in feature_names
+
 
 
 
@@ -480,8 +541,10 @@ CROP_IMAGES = {
 }
 
 
+
 def show_crop_photo(crop_name):
     image_path = CROP_IMAGES.get(crop_name)
+
 
     if image_path and image_path.exists():
         st.image(str(image_path), use_container_width=True)
@@ -490,8 +553,10 @@ def show_crop_photo(crop_name):
 
 
 
+
 def navigate(page):
     st.session_state["page"] = page
+
 
 
 
@@ -501,9 +566,11 @@ def open_farmer():
 
 
 
+
 def open_technical():
     st.session_state["input_mode"] = "Technical Mode"
     navigate("Crop Recommendation")
+
 
 
 
@@ -511,8 +578,10 @@ def predict(values, mode):
     state_key = f"result_{mode}"
 
 
+
     try:
         encoded = pd.get_dummies(pd.DataFrame([values]))
+
 
 
         missing_numeric = [
@@ -525,11 +594,13 @@ def predict(values, mode):
         ]
 
 
+
         if missing_numeric:
             raise ValueError(
                 "Unsupported model input columns: "
                 + ", ".join(missing_numeric)
             )
+
 
 
         for field in ("district", "season", "soil_type"):
@@ -540,7 +611,9 @@ def predict(values, mode):
             ]
 
 
+
             selected = f"{field}_{values[field]}"
+
 
 
             if category_columns and selected not in category_columns:
@@ -551,18 +624,22 @@ def predict(values, mode):
                 )
 
 
+
         encoded = encoded.reindex(
             columns=feature_names,
             fill_value=0,
         )
 
 
+
         prediction = model.predict(encoded)[0]
         scores = []
 
 
+
         if hasattr(model, "predict_proba"):
             probabilities = model.predict_proba(encoded)[0]
+
 
 
             scores = sorted(
@@ -572,11 +649,13 @@ def predict(values, mode):
             )[:3]
 
 
+
         st.session_state[state_key] = {
             "crop": str(prediction),
             "scores": scores,
             "inputs": dict(values),
         }
+
 
 
     except Exception:
@@ -587,6 +666,7 @@ def predict(values, mode):
             "Please check your inputs and try again."
         )
         return
+
 
 
     # History-saving problems must not erase a successful prediction.
@@ -606,8 +686,10 @@ def predict(values, mode):
 
 
 
+
 def show_metrics(result, mode):
     st.subheader("Submitted conditions")
+
 
 
     if mode == "Farmer Mode":
@@ -616,12 +698,15 @@ def show_metrics(result, mode):
         source = "Manually entered"
 
 
+
     st.caption(
         f"{source} values from the last submitted form—not live readings."
     )
 
 
+
     values = result["inputs"]
+
 
 
     metrics = [
@@ -648,6 +733,7 @@ def show_metrics(result, mode):
     ]
 
 
+
     for column, (key, label, value) in zip(st.columns(4), metrics):
         with column:
             with st.container(key=key):
@@ -655,12 +741,15 @@ def show_metrics(result, mode):
 
 
 
+
 def show_result(mode):
     result = st.session_state.get(f"result_{mode}")
 
 
+
     with st.container(key="result_panel"):
         st.caption(f"{mode.upper()} / MODEL OUTPUT")
+
 
 
         if result is None:
@@ -674,14 +763,17 @@ def show_result(mode):
             show_crop_photo(result["crop"])
 
 
+
             st.write(
                 f"{result['inputs']['district']} · "
                 f"{result['inputs']['soil_type']}"
             )
 
 
+
             st.caption(result["inputs"]["season"])
             st.caption("Based on the last submitted form.")
+
 
 
     if result is not None:
@@ -689,15 +781,18 @@ def show_result(mode):
             st.subheader("Top model scores")
 
 
+
             if result["scores"]:
                 for crop, probability in result["scores"]:
                     probability = float(probability)
+
 
 
                     st.write(f"{crop} — {probability:.1%}")
                     st.progress(
                         max(0.0, min(1.0, probability))
                     )
+
 
 
                 st.caption(
@@ -708,6 +803,7 @@ def show_result(mode):
                 st.write(
                     "This model does not provide class probabilities."
                 )
+
 
 
             with st.expander("View all submitted model inputs"):
@@ -722,10 +818,12 @@ def show_result(mode):
                 )
 
 
+
                 st.dataframe(
                     table,
                     hide_index=True,
                 )
+
 
 
     with st.container(key="project_note"):
@@ -737,13 +835,16 @@ def show_result(mode):
 
 
 
+
 def farmer_form():
     st.subheader("Tell us about your farm")
     st.caption("Simple questions. No technical measurements required.")
 
 
+
     with st.form("farmer_form"):
         left, right = st.columns(2)
+
 
 
         with left:
@@ -754,6 +855,7 @@ def farmer_form():
             )
 
 
+
             soil = st.selectbox(
                 "How does your soil feel?",
                 SOILS,
@@ -761,11 +863,13 @@ def farmer_form():
             )
 
 
+
             irrigation = st.selectbox(
                 "Can you water during dry days?",
                 ["No", "A little", "Yes"],
                 key="farmer_irrigation",
             )
+
 
 
         with right:
@@ -776,11 +880,13 @@ def farmer_form():
             )
 
 
+
             drainage = st.selectbox(
                 "After rain, does water stay?",
                 list(DRAINAGE),
                 key="farmer_drainage",
             )
+
 
 
         st.info(
@@ -789,10 +895,12 @@ def farmer_form():
         )
 
 
+
         submitted = st.form_submit_button(
             "Recommend a crop",
             type="primary",
         )
+
 
 
     if submitted:
@@ -803,14 +911,17 @@ def farmer_form():
         }[district]
 
 
+
         # Demonstration rules retained from the existing prototype.
         # These are not a physical rainfall or irrigation model.
         if drainage == "Yes, for long":
             rainfall -= 100
 
 
+
         if irrigation != "No":
             rainfall += 100
+
 
 
         values = {
@@ -827,11 +938,14 @@ def farmer_form():
         }
 
 
+
         if HAS_DRAINAGE:
             values["drainage_score"] = DRAINAGE[drainage]
 
 
+
         predict(values, "Farmer Mode")
+
 
 
 
@@ -842,8 +956,10 @@ def technical_form():
     )
 
 
+
     with st.form("technical_form"):
         left, right = st.columns(2)
+
 
 
         with left:
@@ -854,11 +970,13 @@ def technical_form():
             )
 
 
+
             soil = st.selectbox(
                 "Soil type",
                 SOILS,
                 key="tech_soil",
             )
+
 
 
             ph = st.number_input(
@@ -871,6 +989,7 @@ def technical_form():
             )
 
 
+
             nitrogen = st.number_input(
                 "Nitrogen (N)",
                 min_value=0,
@@ -878,6 +997,7 @@ def technical_form():
                 value=60,
                 key="tech_nitrogen",
             )
+
 
 
             phosphorus = st.number_input(
@@ -889,6 +1009,7 @@ def technical_form():
             )
 
 
+
             potassium = st.number_input(
                 "Potassium (K)",
                 min_value=0,
@@ -896,6 +1017,7 @@ def technical_form():
                 value=50,
                 key="tech_potassium",
             )
+
 
 
         with right:
@@ -906,12 +1028,14 @@ def technical_form():
             )
 
 
+
             drainage = st.selectbox(
                 "After rain, does water stay?",
                 list(DRAINAGE),
                 disabled=not HAS_DRAINAGE,
                 key="tech_drainage",
             )
+
 
 
             rainfall = st.number_input(
@@ -921,6 +1045,7 @@ def technical_form():
                 value=850,
                 key="tech_rainfall",
             )
+
 
 
             temperature = st.number_input(
@@ -933,6 +1058,7 @@ def technical_form():
             )
 
 
+
             humidity = st.number_input(
                 "Relative humidity (%)",
                 min_value=20,
@@ -942,11 +1068,13 @@ def technical_form():
             )
 
 
+
         st.caption(
             "Input ranges follow the previous demonstration form. "
             "Nutrient units and rainfall accumulation period still "
             "need verification against the training data."
         )
+
 
 
         if not HAS_DRAINAGE:
@@ -956,10 +1084,12 @@ def technical_form():
             )
 
 
+
         submitted = st.form_submit_button(
             "Run technical prediction",
             type="primary",
         )
+
 
 
     if submitted:
@@ -977,11 +1107,14 @@ def technical_form():
         }
 
 
+
         if HAS_DRAINAGE:
             values["drainage_score"] = DRAINAGE[drainage]
 
 
+
         predict(values, "Technical Mode")
+
 
 
 
@@ -993,8 +1126,10 @@ PAGES = [
 ]
 
 
+
 if st.session_state.get("page") not in PAGES:
     st.session_state["page"] = "Home"
+
 
 
 
@@ -1004,7 +1139,9 @@ with st.sidebar:
     st.divider()
 
 
+
     accounts.account_sidebar()
+
 
 
     page = st.radio(
@@ -1014,9 +1151,11 @@ with st.sidebar:
     )
 
 
+
     st.divider()
     st.markdown("#### Project coverage")
     st.write("Mukono · Luweero · Wakiso")
+
 
 
     st.markdown("#### Model status")
@@ -1025,13 +1164,16 @@ with st.sidebar:
 
 
 
+
 # Top navigation bar
 st.markdown("### Smart Agri-Intelligence")
+
 
 nav_home, nav_farmer, nav_technical, nav_history, nav_about = st.columns(
     5,
     gap="small",
 )
+
 
 with nav_home:
     if st.button(
@@ -1041,6 +1183,7 @@ with nav_home:
     ):
         st.session_state["page"] = "Home"
         st.rerun()
+
 
 with nav_farmer:
     if st.button(
@@ -1052,6 +1195,7 @@ with nav_farmer:
         st.session_state["page"] = "Crop Recommendation"
         st.rerun()
 
+
 with nav_technical:
     if st.button(
         "Technical Mode",
@@ -1062,6 +1206,7 @@ with nav_technical:
         st.session_state["page"] = "Crop Recommendation"
         st.rerun()
 
+
 with nav_history:
     if st.button(
         "My Recommendations",
@@ -1070,6 +1215,7 @@ with nav_history:
     ):
         st.session_state["page"] = "My Recommendations"
         st.rerun()
+
 
 with nav_about:
     if st.button(
@@ -1080,7 +1226,9 @@ with nav_about:
         st.session_state["page"] = "About the Project"
         st.rerun()
 
+
 st.divider()
+
 
 
 
@@ -1099,21 +1247,26 @@ if page == "Home":
                 IMAGES_DIR / "happy_woman.jpg",
             ]
 
+
             available_images = [
                 str(image) for image in slideshow_images
                 if image.exists()
             ]
 
+
             if not available_images:
                 st.caption("Farm photos are not available.")
                 return
+
 
             slide_number = st.session_state.get(
                 "slideshow_index",
                 0,
             )
 
+
             slide_number = slide_number % len(available_images)
+
 
             with st.container(key="slideshow_frame"):
                 st.image(
@@ -1121,21 +1274,26 @@ if page == "Home":
                     use_container_width=True,
                 )
 
+
             st.session_state["slideshow_index"] = (
                 slide_number + 1
             )
 
+
         show_slideshow()
+
 
         st.caption("SMART AGRI-INTELLIGENCE / CENTRAL UGANDA")
         st.title("Your land. Your season.")
         st.subheader("A more informed starting point for planting.")
 
 
+
         st.write(
             "Explore crop recommendations using soil and weather "
             "conditions through a simple research prototype."
         )
+
 
 
         st.button(
@@ -1145,7 +1303,9 @@ if page == "Home":
         )
 
 
+
     st.subheader("Choose the experience that fits your information")
+
 
 
     farmer_card, technical_card = st.columns(
@@ -1154,10 +1314,12 @@ if page == "Home":
     )
 
 
+
     with farmer_card:
         with st.container(key="farmer_intro"):
             st.caption("SIMPLE INPUTS")
             st.subheader("Farmer Mode")
+
 
 
             st.write(
@@ -1166,10 +1328,12 @@ if page == "Home":
             )
 
 
+
             st.caption(
                 "Unmeasured inputs use fixed and rule-assigned "
                 "demonstration values."
             )
+
 
 
             st.button(
@@ -1179,10 +1343,12 @@ if page == "Home":
             )
 
 
+
     with technical_card:
         with st.container(key="technical_intro"):
             st.caption("DETAILED INPUTS")
             st.subheader("Technical Mode")
+
 
 
             st.write(
@@ -1191,10 +1357,12 @@ if page == "Home":
             )
 
 
+
             st.caption(
                 "Designed for simulation and testing, "
                 "not automatic sensor collection."
             )
+
 
 
             st.button(
@@ -1204,8 +1372,10 @@ if page == "Home":
             )
 
 
+
     st.write("")
     st.subheader("How it works")
+
 
 
     steps = [
@@ -1230,6 +1400,7 @@ if page == "Home":
     ]
 
 
+
     for column, (key, number, title, text) in zip(
         st.columns(3, gap="large"),
         steps,
@@ -1241,9 +1412,11 @@ if page == "Home":
                 st.write(text)
 
 
+
     with st.container(key="coverage"):
         st.markdown("#### Designed around Central Uganda")
         st.write("Project coverage: Mukono · Luweero · Wakiso")
+
 
 
         st.caption(
@@ -1253,8 +1426,10 @@ if page == "Home":
 
 
 
+
 elif page == "My Recommendations":
     accounts.show_history()
+
 
 
 
@@ -1264,14 +1439,17 @@ elif page == "Crop Recommendation":
         st.title("Explore your next crop")
 
 
+
         st.write(
             "Choose an input mode, submit your conditions "
             "and review the model output."
         )
 
 
+
     with st.container(key="mode_panel"):
         st.markdown("#### Choose your input mode")
+
 
 
         mode = st.radio(
@@ -1280,6 +1458,7 @@ elif page == "Crop Recommendation":
             horizontal=True,
             key="input_mode",
         )
+
 
 
         if mode == "Farmer Mode":
@@ -1294,10 +1473,12 @@ elif page == "Crop Recommendation":
             )
 
 
+
     input_column, output_column = st.columns(
         [1.35, 1],
         gap="large",
     )
+
 
 
     with input_column:
@@ -1308,16 +1489,20 @@ elif page == "Crop Recommendation":
                 technical_form()
 
 
+
     with output_column:
         show_result(mode)
+
 
 
     result = st.session_state.get(f"result_{mode}")
 
 
+
     if result is not None:
         st.divider()
         show_metrics(result, mode)
+
 
 
         st.caption(
@@ -1327,10 +1512,12 @@ elif page == "Crop Recommendation":
 
 
 
+
 else:
     with st.container(key="page_banner"):
         st.caption("SMART AGRI-INTELLIGENCE / ABOUT")
         st.title("Built around the farmer")
+
 
 
         st.write(
@@ -1339,8 +1526,10 @@ else:
         )
 
 
+
     with st.container(key="about_scope"):
         st.subheader("Purpose of the study")
+
 
 
         st.write(
@@ -1350,11 +1539,14 @@ else:
         )
 
 
+
         first, second = st.columns(2, gap="large")
+
 
 
         with first:
             st.markdown("#### What the system does")
+
 
 
             st.write(
@@ -1367,8 +1559,10 @@ else:
             )
 
 
+
         with second:
             st.markdown("#### Current limitations")
+
 
 
             st.write(
@@ -1382,8 +1576,10 @@ else:
             )
 
 
+
         with st.expander("Technical information"):
             st.write("Saved features:", len(feature_names))
+
 
 
             st.write(
@@ -1392,10 +1588,12 @@ else:
             )
 
 
+
             st.caption(
                 "The application uses 'Luweero' consistently. "
                 "Some earlier report drafts used 'Luwero'."
             )
+
 
 
             st.caption(
@@ -1405,8 +1603,10 @@ else:
             )
 
 
+
     with st.container(key="project_note"):
         st.markdown("#### Important interpretation")
+
 
 
         st.write(
@@ -1417,7 +1617,9 @@ else:
 
 
 
+
 st.divider()
+
 
 
 st.caption(
