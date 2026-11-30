@@ -202,22 +202,7 @@ ILLUSTRATIONS = {
 
 BASE_CSS = """
 <style>
-[data-testid="stToolbar"] a[href*="github.com"] {
-    display: none !important;
-}
 
-[data-testid="stToolbar"] button[aria-label*="Deploy" i],
-[data-testid="stToolbar"] button[aria-label*="Edit" i],
-[data-testid="stToolbar"] button[aria-label*="Share" i],
-[data-testid="stToolbar"] button[aria-label*="Star" i],
-[data-testid="stToolbar"] button[aria-label*="Favorite" i],
-[data-testid="stToolbar"] button[title*="Deploy" i],
-[data-testid="stToolbar"] button[title*="Edit" i],
-[data-testid="stToolbar"] button[title*="Share" i],
-[data-testid="stToolbar"] button[title*="Star" i],
-[data-testid="stToolbar"] button[title*="Favorite" i] {
-    display: none !important;
-}
 
 .block-container {
     padding-top: 0.8rem;
