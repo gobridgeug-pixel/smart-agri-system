@@ -18,5 +18,3 @@ primaryColor = "#8BC78B"
 backgroundColor = "#111B17"
 secondaryBackgroundColor = "#1D2B24"
 textColor = "#E8F0E6"
-[client]
-toolbarMode = "minimal"
