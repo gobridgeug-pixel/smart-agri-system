@@ -1,0 +1,1501 @@
+district,season,soil_type,ph,rainfall_mm,temperature_c,humidity,N,P,K,recommended_crop
+Luweero,Second rains (Sep-Nov),Sandy,4.8,550,28.2,75.8,44,36,75,Cassava
+Luweero,First rains (Mar-May),Sandy loam,5.5,775,24.3,67.2,46,35,98,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.5,401,19.8,61.6,55,51,52,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,6.5,573,20.2,58.4,34,58,72,Beans
+Wakiso,First rains (Mar-May),Clay loam,6.4,486,21.3,77.0,48,58,66,Beans
+Wakiso,First rains (Mar-May),Sandy loam,6.5,586,31.3,46.3,29,20,99,Groundnuts
+Mukono,First rains (Mar-May),Sandy,5.3,1258,27.0,78.8,25,29,92,Cassava
+Mukono,First rains (Mar-May),Sandy,6.0,487,24.2,69.9,33,33,114,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.9,857,24.6,67.9,55,38,105,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,6.0,831,25.8,59.4,100,46,68,Maize
+Luweero,Second rains (Sep-Nov),Sandy,6.2,686,21.2,53.0,132,26,75,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,6.3,876,22.2,76.9,45,32,107,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,6.2,831,29.2,61.5,114,34,80,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,5.9,643,31.4,73.9,22,58,82,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Clay loam,7.0,826,29.2,69.7,87,60,57,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,6.3,853,22.1,89.2,62,31,102,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.3,904,19.4,69.8,33,28,114,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,6.4,466,29.4,69.6,53,39,98,Groundnuts
+Wakiso,Second rains (Sep-Nov),Clay loam,6.2,438,21.7,67.1,39,62,52,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,7.1,946,18.3,55.1,37,31,115,Maize
+Wakiso,First rains (Mar-May),Sandy,4.8,1221,28.5,87.5,27,26,115,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,5.5,1172,31.2,66.1,45,23,105,Cassava
+Luweero,First rains (Mar-May),Sandy,5.6,962,32.7,73.7,43,28,85,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.9,862,22.3,63.2,36,53,119,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,5.7,573,19.7,70.4,38,34,63,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Clay loam,6.8,591,19.2,76.7,27,75,55,Beans
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.4,1049,21.9,81.7,42,48,96,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,6.2,812,21.9,65.3,35,25,113,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,5.9,754,22.0,78.7,46,48,93,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.1,801,19.5,72.7,30,45,98,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,6.0,1274,32.7,70.4,58,39,80,Cassava
+Luweero,First rains (Mar-May),Sandy,5.5,561,26.9,45.8,28,42,101,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,6.0,913,18.3,85.4,75,58,92,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy,5.5,1185,27.9,78.4,42,17,112,Cassava
+Mukono,First rains (Mar-May),Clay loam,6.8,968,23.7,69.2,93,38,53,Maize
+Luweero,Second rains (Sep-Nov),Clay loam,6.2,478,15.6,78.6,62,63,72,Beans
+Mukono,First rains (Mar-May),Clay loam,6.5,569,21.1,63.2,63,74,51,Beans
+Wakiso,Second rains (Sep-Nov),Clay loam,7.1,569,21.0,60.2,48,62,64,Beans
+Luweero,Second rains (Sep-Nov),Sandy,6.2,964,28.1,91.5,67,15,113,Cassava
+Wakiso,First rains (Mar-May),Clay loam,6.5,992,24.7,74.8,140,53,43,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,5.7,956,30.5,67.4,54,37,97,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.6,605,17.1,73.6,34,50,53,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,5.2,765,23.6,89.2,55,41,117,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,6.5,450,26.1,50.2,36,24,97,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,5.8,519,29.5,84.8,35,20,113,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,6.8,727,21.2,78.5,100,59,44,Beans
+Luweero,First rains (Mar-May),Loamy,7.4,526,21.6,71.3,51,70,61,Beans
+Wakiso,First rains (Mar-May),Loamy,6.3,614,25.9,59.1,34,65,111,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,5.6,656,32.7,67.7,37,55,99,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy loam,5.4,1276,28.0,82.4,40,38,109,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,6.4,532,28.9,58.7,24,55,100,Groundnuts
+Wakiso,Second rains (Sep-Nov),Clay loam,6.0,527,17.4,59.5,20,63,81,Beans
+Wakiso,Second rains (Sep-Nov),Sandy,5.6,970,31.8,66.4,53,22,92,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,5.8,798,24.2,67.3,72,54,116,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,7.1,480,19.7,67.9,59,76,99,Beans
+Luweero,First rains (Mar-May),Sandy,6.5,541,25.8,68.9,51,49,107,Groundnuts
+Luweero,Second rains (Sep-Nov),Clay loam,6.9,688,30.0,77.0,121,40,75,Maize
+Mukono,First rains (Mar-May),Loamy,7.5,992,24.8,57.0,140,75,54,Beans
+Luweero,Second rains (Sep-Nov),Loamy,6.8,554,20.6,76.5,58,78,56,Beans
+Luweero,First rains (Mar-May),Sandy loam,5.6,821,24.5,86.3,138,18,46,Cassava
+Wakiso,First rains (Mar-May),Sandy loam,5.6,507,24.0,57.6,26,54,96,Groundnuts
+Mukono,Second rains (Sep-Nov),Clay loam,7.1,406,20.6,79.8,65,53,50,Beans
+Mukono,First rains (Mar-May),Loamy,7.5,636,15.8,64.9,47,57,66,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,6.5,495,25.6,77.7,35,63,72,Maize
+Wakiso,First rains (Mar-May),Sandy,5.9,404,15.9,51.8,24,33,58,Groundnuts
+Wakiso,Second rains (Sep-Nov),Loamy,6.8,841,23.3,66.3,138,48,54,Beans
+Luweero,First rains (Mar-May),Clay loam,6.2,628,22.2,75.7,31,67,77,Beans
+Luweero,Second rains (Sep-Nov),Sandy,5.4,1068,29.3,71.6,34,36,116,Cassava
+Wakiso,First rains (Mar-May),Loamy,6.4,752,18.4,72.5,53,51,110,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,7.1,779,24.8,75.3,102,48,42,Maize
+Mukono,First rains (Mar-May),Loamy,7.4,620,19.2,68.8,22,68,60,Beans
+Wakiso,First rains (Mar-May),Sandy,6.1,659,29.8,62.7,46,20,116,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy,5.7,657,28.2,62.1,33,47,75,Groundnuts
+Wakiso,Second rains (Sep-Nov),Loamy,6.6,1141,31.4,67.2,26,48,116,Maize
+Wakiso,First rains (Mar-May),Sandy loam,5.6,504,32.6,69.2,21,54,81,Groundnuts
+Luweero,First rains (Mar-May),Loamy,5.7,925,20.4,81.1,73,48,93,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy,6.2,709,24.4,48.6,39,25,117,Groundnuts
+Mukono,First rains (Mar-May),Loamy,6.3,600,17.7,58.7,27,51,73,Beans
+Luweero,Second rains (Sep-Nov),Loamy,7.1,1159,27.8,61.5,37,55,80,Beans
+Mukono,Second rains (Sep-Nov),Sandy,5.7,1357,32.8,84.5,31,39,104,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,5.8,1258,29.0,84.1,54,19,92,Cassava
+Wakiso,First rains (Mar-May),Clay loam,7.0,928,23.1,68.3,86,57,67,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,7.2,842,21.7,76.2,135,32,68,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,6.4,453,28.0,56.8,25,26,89,Groundnuts
+Mukono,First rains (Mar-May),Sandy,6.5,1090,30.3,69.7,26,42,107,Groundnuts
+Mukono,Second rains (Sep-Nov),Clay loam,6.7,653,22.9,68.1,103,46,47,Maize
+Mukono,First rains (Mar-May),Sandy loam,6.0,530,30.2,57.0,30,22,81,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,5.3,958,25.5,75.6,26,24,118,Cassava
+Wakiso,First rains (Mar-May),Sandy,5.7,504,28.0,49.7,54,47,77,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,6.1,1178,31.6,68.9,40,16,90,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,5.3,1252,30.2,65.1,46,29,105,Cassava
+Wakiso,First rains (Mar-May),Loamy,6.2,434,18.5,65.4,44,48,63,Maize
+Mukono,Second rains (Sep-Nov),Loamy,7.1,927,21.5,65.7,111,65,72,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,6.1,780,25.6,65.6,105,26,47,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy loam,6.0,980,27.8,94.6,45,15,95,Cassava
+Wakiso,First rains (Mar-May),Clay loam,6.2,602,20.6,68.3,28,48,69,Beans
+Luweero,First rains (Mar-May),Loamy,7.5,509,18.6,68.8,41,59,69,Beans
+Mukono,Second rains (Sep-Nov),Clay loam,6.4,726,26.9,73.2,45,46,85,Maize
+Luweero,Second rains (Sep-Nov),Sandy,5.8,982,29.7,78.1,31,17,80,Cassava
+Wakiso,First rains (Mar-May),Clay loam,7.1,926,26.3,58.7,101,75,74,Beans
+Luweero,Second rains (Sep-Nov),Sandy,5.3,951,26.9,87.9,56,15,109,Cassava
+Luweero,First rains (Mar-May),Sandy,6.3,611,20.8,49.3,38,36,68,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy,6.0,1398,31.2,88.5,27,18,96,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.9,1299,32.2,76.5,29,22,111,Cassava
+Luweero,First rains (Mar-May),Clay loam,6.4,491,20.7,78.7,31,51,84,Beans
+Mukono,Second rains (Sep-Nov),Clay loam,6.0,680,26.9,65.5,87,63,75,Maize
+Mukono,Second rains (Sep-Nov),Loamy,5.9,796,25.3,60.6,85,50,56,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,5.2,1269,27.3,81.3,57,31,101,Cassava
+Mukono,First rains (Mar-May),Loamy,7.1,734,22.1,75.8,134,35,74,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.2,532,21.5,67.4,46,41,69,Groundnuts
+Luweero,First rains (Mar-May),Loamy,6.8,536,20.3,65.8,34,62,61,Beans
+Luweero,First rains (Mar-May),Loamy,6.2,408,17.4,72.7,56,56,79,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy,5.9,549,31.8,57.2,25,48,81,Groundnuts
+Luweero,First rains (Mar-May),Clay loam,6.7,792,27.7,63.3,105,41,64,Maize
+Luweero,First rains (Mar-May),Loamy,7.1,769,22.6,72.0,140,60,66,Maize
+Luweero,Second rains (Sep-Nov),Clay loam,7.4,633,19.5,66.1,35,70,54,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,6.2,737,31.1,55.6,33,35,86,Groundnuts
+Luweero,First rains (Mar-May),Loamy,7.1,501,21.5,79.4,24,38,54,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,6.2,611,16.4,65.3,22,46,59,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.2,1125,26.2,69.1,58,28,95,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,5.2,1376,28.3,72.3,33,34,99,Cassava
+Luweero,First rains (Mar-May),Sandy loam,5.8,1040,18.4,72.6,66,26,103,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.5,982,19.7,63.4,69,54,96,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,7.3,630,19.5,60.1,33,65,84,Beans
+Luweero,First rains (Mar-May),Loamy,7.0,683,22.4,68.3,97,32,63,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,6.2,967,18.9,90.0,54,58,100,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy loam,5.3,946,22.8,88.6,43,57,109,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy,6.1,505,25.3,61.9,37,33,90,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,5.7,938,18.4,89.0,45,31,96,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.1,824,18.5,74.8,45,75,105,Beans
+Luweero,First rains (Mar-May),Sandy loam,5.6,1008,18.1,73.1,59,58,94,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Clay loam,7.0,908,28.2,56.2,127,62,50,Maize
+Mukono,First rains (Mar-May),Sandy loam,5.8,1389,26.6,76.8,63,39,108,Cassava
+Luweero,First rains (Mar-May),Loamy,6.1,509,32.5,89.9,34,31,111,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,7.4,453,17.5,66.6,29,75,78,Beans
+Wakiso,First rains (Mar-May),Loamy,6.3,700,21.9,69.7,110,58,47,Maize
+Wakiso,First rains (Mar-May),Loamy,7.4,1308,32.6,71.3,39,70,107,Beans
+Wakiso,First rains (Mar-May),Clay loam,6.6,603,17.6,74.0,37,54,97,Beans
+Wakiso,First rains (Mar-May),Sandy,5.4,959,22.9,78.2,72,30,118,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,6.7,423,22.6,73.7,35,44,94,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,4.9,438,18.6,70.6,39,32,84,Cassava
+Mukono,First rains (Mar-May),Clay loam,6.8,582,25.4,57.6,45,65,108,Maize
+Wakiso,First rains (Mar-May),Sandy loam,5.8,808,19.4,69.0,43,28,105,Sweet potatoes
+Mukono,First rains (Mar-May),Clay loam,6.7,1299,31.5,72.8,54,31,84,Maize
+Wakiso,First rains (Mar-May),Clay loam,6.8,1026,22.1,66.0,61,54,106,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,6.2,537,30.8,88.5,26,45,76,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.6,580,25.6,67.1,40,24,92,Groundnuts
+Mukono,First rains (Mar-May),Sandy,5.2,1102,29.8,82.5,67,17,120,Cassava
+Wakiso,First rains (Mar-May),Loamy,7.4,542,18.4,69.0,35,57,53,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,5.6,710,27.2,55.8,38,28,80,Groundnuts
+Wakiso,Second rains (Sep-Nov),Loamy,6.2,1015,21.6,71.1,62,34,110,Sweet potatoes
+Mukono,First rains (Mar-May),Loamy,5.5,862,19.7,87.1,58,33,115,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.5,627,15.8,69.5,61,21,90,Cassava
+Wakiso,First rains (Mar-May),Loamy,5.7,974,23.7,85.0,46,39,114,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Clay loam,6.0,488,19.9,58.2,21,77,97,Beans
+Mukono,First rains (Mar-May),Sandy loam,6.1,875,20.2,71.4,71,37,104,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,5.3,841,19.1,92.5,70,36,109,Cassava
+Mukono,First rains (Mar-May),Clay loam,6.9,806,29.4,70.3,84,33,41,Maize
+Wakiso,First rains (Mar-May),Loamy,6.4,613,15.3,72.7,55,80,78,Beans
+Mukono,Second rains (Sep-Nov),Loamy,6.5,1185,31.1,75.0,51,48,100,Maize
+Wakiso,Second rains (Sep-Nov),Clay loam,6.4,434,20.6,79.4,40,68,51,Beans
+Wakiso,First rains (Mar-May),Loamy,6.1,548,16.0,61.1,49,56,79,Beans
+Mukono,First rains (Mar-May),Sandy loam,5.3,1324,29.1,83.8,59,14,87,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,6.1,794,25.8,83.6,75,45,113,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,6.6,730,28.9,61.3,117,51,48,Maize
+Wakiso,Second rains (Sep-Nov),Clay loam,7.0,788,23.9,70.2,114,50,57,Maize
+Luweero,First rains (Mar-May),Sandy loam,6.2,1025,30.1,69.2,30,38,93,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.0,1254,30.9,74.0,66,37,116,Cassava
+Mukono,First rains (Mar-May),Sandy loam,5.2,981,29.8,68.2,65,10,91,Cassava
+Wakiso,First rains (Mar-May),Clay loam,6.7,411,15.7,64.8,48,54,58,Beans
+Luweero,Second rains (Sep-Nov),Loamy,6.8,995,22.4,57.2,95,54,71,Maize
+Wakiso,First rains (Mar-May),Sandy loam,6.1,791,18.9,67.1,50,18,113,Cassava
+Wakiso,First rains (Mar-May),Clay loam,7.0,504,16.4,55.7,38,74,70,Beans
+Mukono,Second rains (Sep-Nov),Sandy,5.6,720,31.7,46.3,30,32,112,Groundnuts
+Luweero,First rains (Mar-May),Loamy,6.3,719,28.0,76.5,125,38,82,Maize
+Luweero,Second rains (Sep-Nov),Loamy,7.1,656,29.3,78.8,92,48,40,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.1,519,21.3,70.9,36,28,63,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy,5.8,469,27.2,49.4,36,28,103,Groundnuts
+Mukono,First rains (Mar-May),Loamy,6.3,540,19.3,75.7,62,48,57,Beans
+Mukono,First rains (Mar-May),Loamy,5.4,1212,28.0,69.1,33,49,99,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.6,839,18.5,64.2,54,39,110,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,7.0,464,25.2,71.0,46,66,80,Beans
+Mukono,Second rains (Sep-Nov),Clay loam,6.1,704,27.6,55.9,34,33,78,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,7.1,707,23.6,58.8,107,34,64,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,6.2,1018,22.2,61.1,58,36,111,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy,5.6,573,31.7,51.1,55,20,83,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy,5.2,1067,32.6,86.8,52,38,85,Cassava
+Mukono,First rains (Mar-May),Loamy,7.4,590,20.1,71.9,46,56,86,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,5.3,1006,27.9,71.7,70,10,101,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.9,696,25.6,88.3,122,54,67,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,6.6,433,17.4,57.2,43,60,72,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,6.3,664,26.5,49.9,22,29,80,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,5.8,910,25.4,73.9,127,47,67,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,6.2,434,15.2,65.3,59,25,97,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy,5.9,682,25.3,81.5,47,34,91,Cassava
+Mukono,First rains (Mar-May),Clay loam,6.9,823,25.8,79.1,89,32,84,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,6.1,786,23.9,95.0,132,16,75,Cassava
+Luweero,First rains (Mar-May),Loamy,7.1,787,19.6,74.1,68,33,94,Maize
+Luweero,First rains (Mar-May),Sandy loam,6.2,593,17.6,68.0,57,46,89,Groundnuts
+Luweero,First rains (Mar-May),Loamy,7.4,479,17.0,80.0,23,70,67,Beans
+Wakiso,First rains (Mar-May),Sandy loam,5.6,693,26.8,88.3,85,11,84,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,6.0,1103,26.7,57.1,39,45,94,Groundnuts
+Wakiso,First rains (Mar-May),Clay loam,6.5,880,24.6,58.9,101,64,71,Beans
+Luweero,Second rains (Sep-Nov),Clay loam,7.1,640,15.7,75.9,23,55,97,Beans
+Mukono,Second rains (Sep-Nov),Sandy,5.4,971,32.4,76.9,62,29,94,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,5.3,963,32.3,74.8,52,31,110,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,5.9,655,25.3,67.4,108,47,58,Maize
+Luweero,Second rains (Sep-Nov),Sandy,6.5,628,22.0,48.6,48,34,82,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,6.7,503,19.2,62.9,54,63,55,Beans
+Mukono,First rains (Mar-May),Sandy loam,6.6,739,26.5,64.2,55,31,120,Groundnuts
+Mukono,First rains (Mar-May),Loamy,6.2,909,21.1,75.7,123,60,59,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,5.4,607,29.4,73.3,54,19,104,Cassava
+Mukono,Second rains (Sep-Nov),Sandy,6.0,543,28.1,55.8,36,52,118,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,6.3,710,26.8,81.6,32,31,99,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.3,548,24.8,55.6,33,38,80,Maize
+Mukono,First rains (Mar-May),Clay loam,7.0,534,22.5,64.6,51,64,92,Beans
+Mukono,First rains (Mar-May),Sandy loam,6.1,460,31.1,75.3,54,52,73,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,6.7,571,15.3,74.9,40,55,68,Beans
+Mukono,First rains (Mar-May),Loamy,5.8,876,22.9,81.7,53,57,96,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,7.0,724,21.0,69.3,103,43,85,Maize
+Mukono,First rains (Mar-May),Loamy,5.3,872,28.1,68.0,112,51,71,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy,5.6,409,22.2,93.6,36,10,84,Cassava
+Luweero,First rains (Mar-May),Sandy loam,5.6,529,28.5,55.8,34,25,97,Groundnuts
+Luweero,First rains (Mar-May),Clay loam,6.3,816,19.6,55.0,30,62,103,Beans
+Luweero,Second rains (Sep-Nov),Clay loam,6.4,771,25.2,59.2,123,45,76,Maize
+Luweero,First rains (Mar-May),Clay loam,6.9,1121,25.3,70.0,53,48,112,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,6.3,799,26.9,76.7,105,39,60,Maize
+Luweero,Second rains (Sep-Nov),Loamy,6.6,700,29.5,62.5,118,45,66,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,5.9,942,24.5,71.4,92,25,41,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,6.1,412,16.5,69.6,45,53,66,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy,5.2,1396,32.4,67.3,47,30,97,Cassava
+Wakiso,First rains (Mar-May),Clay loam,6.0,561,20.7,69.2,46,71,75,Beans
+Wakiso,Second rains (Sep-Nov),Sandy,6.4,458,31.0,47.9,38,25,112,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,6.0,1367,27.7,84.3,46,33,89,Cassava
+Wakiso,First rains (Mar-May),Sandy loam,4.9,1352,30.0,82.2,59,26,91,Cassava
+Mukono,Second rains (Sep-Nov),Sandy,5.2,1032,25.1,74.4,69,40,114,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.4,947,25.4,74.2,54,41,103,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,5.4,754,21.1,82.1,51,59,114,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,5.8,1038,23.6,60.0,59,25,99,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,6.4,463,28.8,77.3,20,50,91,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy,5.8,699,25.4,69.5,55,49,81,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,5.7,1299,30.5,69.1,42,28,105,Cassava
+Mukono,Second rains (Sep-Nov),Sandy,5.6,740,29.9,68.4,31,37,93,Groundnuts
+Luweero,First rains (Mar-May),Clay loam,5.8,754,25.9,69.6,47,34,107,Maize
+Mukono,Second rains (Sep-Nov),Loamy,7.4,995,32.5,56.7,63,76,99,Beans
+Luweero,First rains (Mar-May),Loamy,6.7,547,19.3,72.2,57,61,62,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,6.3,888,19.7,71.5,75,58,111,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy loam,5.5,1362,27.8,90.7,38,17,89,Cassava
+Mukono,First rains (Mar-May),Sandy,5.1,1321,31.5,90.6,25,20,88,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.6,601,29.6,52.7,23,35,83,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy,5.9,719,25.7,88.9,133,13,71,Cassava
+Mukono,First rains (Mar-May),Clay loam,6.2,882,22.1,78.4,111,39,81,Maize
+Mukono,Second rains (Sep-Nov),Loamy,5.2,933,29.4,81.3,104,46,55,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy,6.6,616,30.2,61.1,41,49,119,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,5.1,1307,28.6,73.4,38,35,113,Cassava
+Mukono,First rains (Mar-May),Sandy,5.7,800,20.9,85.6,39,25,105,Cassava
+Luweero,First rains (Mar-May),Loamy,6.7,621,26.8,58.5,46,59,83,Beans
+Luweero,Second rains (Sep-Nov),Clay loam,6.5,587,16.1,72.1,59,61,75,Beans
+Luweero,First rains (Mar-May),Sandy loam,5.4,755,19.5,82.7,61,31,116,Cassava
+Mukono,First rains (Mar-May),Sandy loam,5.6,1289,27.6,86.6,68,39,102,Cassava
+Wakiso,First rains (Mar-May),Sandy,5.0,887,25.2,80.9,108,26,84,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,6.5,775,23.0,56.1,86,42,62,Maize
+Wakiso,First rains (Mar-May),Loamy,7.1,1312,26.0,57.2,30,79,101,Beans
+Luweero,First rains (Mar-May),Sandy loam,5.1,1305,26.2,89.1,70,27,87,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,6.1,651,32.6,70.4,29,35,80,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,6.0,658,23.5,69.7,139,21,84,Cassava
+Wakiso,First rains (Mar-May),Loamy,6.1,515,21.5,73.2,23,59,87,Beans
+Wakiso,First rains (Mar-May),Clay loam,6.1,928,29.6,73.0,129,63,47,Maize
+Wakiso,First rains (Mar-May),Sandy loam,5.2,1191,27.7,88.5,60,34,106,Cassava
+Luweero,Second rains (Sep-Nov),Sandy,5.9,635,26.8,49.3,50,51,71,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.3,532,27.6,68.2,39,45,76,Beans
+Mukono,First rains (Mar-May),Loamy,6.4,933,23.1,65.3,37,44,116,Maize
+Wakiso,First rains (Mar-May),Clay loam,6.9,484,18.6,76.6,21,71,68,Beans
+Luweero,First rains (Mar-May),Loamy,5.9,1103,30.2,66.8,42,45,81,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy,5.6,726,29.2,47.1,85,31,61,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,6.4,1001,25.7,62.0,47,25,97,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,5.4,896,22.1,83.2,40,38,112,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.4,891,24.8,89.0,51,46,115,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.9,597,21.6,62.7,62,64,94,Beans
+Wakiso,First rains (Mar-May),Loamy,5.8,915,24.8,88.9,43,36,91,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy,5.1,636,29.9,80.3,36,21,76,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,5.4,862,25.5,88.5,49,60,113,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,6.5,814,19.0,87.8,38,30,115,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy,5.8,532,32.0,62.0,52,47,115,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,5.9,466,29.2,55.5,20,60,75,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,5.5,452,31.7,46.2,48,38,85,Groundnuts
+Wakiso,First rains (Mar-May),Clay loam,6.9,742,29.2,58.5,90,40,71,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.5,851,20.5,83.6,75,26,116,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,5.9,769,27.5,75.2,91,49,85,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.0,786,18.6,80.8,43,55,118,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,6.4,526,22.1,61.8,63,72,93,Beans
+Luweero,Second rains (Sep-Nov),Sandy,5.4,1269,29.9,79.7,49,32,85,Cassava
+Wakiso,First rains (Mar-May),Clay loam,6.2,753,27.9,76.9,86,57,81,Maize
+Luweero,First rains (Mar-May),Loamy,5.2,954,22.9,60.7,54,57,115,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.3,598,30.2,64.3,54,42,116,Groundnuts
+Mukono,First rains (Mar-May),Sandy,5.5,819,25.6,81.8,36,11,117,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy,6.1,713,31.0,46.0,31,52,118,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,6.2,1003,20.8,61.8,44,40,110,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,5.2,1392,30.2,83.2,56,34,82,Cassava
+Luweero,Second rains (Sep-Nov),Sandy,6.0,598,25.5,58.3,24,41,100,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.4,1270,30.3,66.3,38,62,105,Beans
+Luweero,Second rains (Sep-Nov),Clay loam,7.3,961,29.2,63.0,33,55,89,Beans
+Mukono,First rains (Mar-May),Loamy,5.3,872,24.2,65.9,47,32,106,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,5.2,979,27.1,77.3,45,40,107,Cassava
+Wakiso,First rains (Mar-May),Loamy,7.1,915,26.2,76.6,96,55,78,Beans
+Mukono,First rains (Mar-May),Clay loam,6.3,1316,26.3,62.1,59,60,85,Beans
+Luweero,First rains (Mar-May),Sandy loam,5.7,784,24.9,78.3,47,51,94,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,5.0,876,22.4,71.2,45,37,102,Cassava
+Mukono,First rains (Mar-May),Sandy loam,6.3,475,29.5,48.6,46,37,92,Groundnuts
+Wakiso,Second rains (Sep-Nov),Clay loam,6.7,623,16.8,59.3,52,65,82,Beans
+Wakiso,Second rains (Sep-Nov),Clay loam,6.2,1317,30.7,74.0,53,57,96,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,6.0,835,20.6,88.4,52,55,98,Sweet potatoes
+Mukono,First rains (Mar-May),Loamy,7.2,401,17.3,73.8,24,73,53,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,5.7,633,30.8,68.4,22,24,71,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,6.1,1202,27.9,66.3,66,13,88,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,6.2,425,19.3,56.7,53,31,68,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy,6.1,567,31.2,64.6,21,21,89,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,6.1,552,29.1,67.3,50,43,102,Groundnuts
+Wakiso,Second rains (Sep-Nov),Clay loam,6.2,826,28.7,66.2,139,34,52,Maize
+Mukono,Second rains (Sep-Nov),Sandy,5.2,502,25.7,92.0,26,34,105,Cassava
+Luweero,First rains (Mar-May),Sandy,5.6,638,19.3,86.9,39,29,91,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,5.8,1015,32.2,68.0,38,37,115,Cassava
+Luweero,First rains (Mar-May),Sandy loam,5.6,698,25.8,68.6,47,25,73,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.3,551,29.4,47.0,41,27,73,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy,6.5,518,28.1,53.8,23,24,96,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,5.8,980,22.1,65.3,50,38,91,Sweet potatoes
+Mukono,First rains (Mar-May),Loamy,7.0,749,26.1,74.8,115,58,69,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.9,882,19.5,64.6,69,49,103,Sweet potatoes
+Luweero,First rains (Mar-May),Clay loam,6.4,664,25.0,61.6,96,64,58,Maize
+Mukono,Second rains (Sep-Nov),Loamy,6.3,848,21.6,59.3,132,55,43,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,5.6,880,19.3,88.9,66,26,92,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy,6.0,722,30.4,46.3,47,51,94,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,6.0,801,23.8,62.1,52,27,93,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,5.3,826,18.8,93.2,61,31,94,Cassava
+Mukono,First rains (Mar-May),Clay loam,7.4,591,22.0,68.0,53,60,92,Beans
+Wakiso,First rains (Mar-May),Sandy loam,5.2,1138,29.4,66.3,45,33,92,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,6.7,697,27.2,71.9,117,50,71,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,6.0,738,22.4,76.3,113,43,66,Maize
+Mukono,First rains (Mar-May),Sandy loam,5.7,605,24.9,60.8,43,22,100,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,6.1,460,28.0,70.4,34,76,116,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,6.8,819,25.1,64.7,139,40,56,Maize
+Mukono,Second rains (Sep-Nov),Clay loam,6.1,1017,23.5,78.8,53,56,111,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,5.6,985,25.8,94.1,70,27,107,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,5.1,1314,25.6,84.0,55,13,80,Cassava
+Mukono,First rains (Mar-May),Sandy,6.1,1326,28.7,94.2,61,29,109,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,5.7,1335,29.5,93.3,37,12,93,Cassava
+Wakiso,Second rains (Sep-Nov),Clay loam,5.8,673,24.6,57.0,97,39,58,Maize
+Luweero,Second rains (Sep-Nov),Sandy,5.6,1122,31.9,48.5,68,41,92,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,6.7,560,22.3,61.2,64,52,95,Beans
+Mukono,First rains (Mar-May),Sandy,6.1,839,21.0,94.8,57,22,95,Cassava
+Mukono,Second rains (Sep-Nov),Clay loam,6.9,481,24.6,69.9,32,35,79,Maize
+Luweero,Second rains (Sep-Nov),Loamy,7.3,470,21.2,57.8,55,55,89,Beans
+Mukono,Second rains (Sep-Nov),Loamy,7.2,959,23.7,74.3,92,42,50,Maize
+Wakiso,First rains (Mar-May),Sandy loam,5.1,1375,31.9,73.6,37,26,111,Cassava
+Wakiso,First rains (Mar-May),Sandy loam,5.6,1195,25.5,85.9,46,32,111,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.3,503,28.3,51.4,40,20,71,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,6.4,713,29.7,60.9,31,41,110,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy,5.9,1199,28.0,69.4,52,40,110,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,6.5,1293,26.9,48.8,33,26,92,Groundnuts
+Wakiso,Second rains (Sep-Nov),Clay loam,5.9,594,31.0,73.7,45,33,111,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.3,989,33.0,69.9,33,36,85,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,5.9,1082,30.5,86.8,68,36,102,Cassava
+Mukono,First rains (Mar-May),Sandy,5.8,1236,30.0,71.2,67,27,115,Cassava
+Mukono,First rains (Mar-May),Loamy,5.7,782,25.1,66.1,59,44,107,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy loam,4.8,1105,28.5,79.1,36,33,109,Cassava
+Luweero,First rains (Mar-May),Sandy,5.2,1141,26.7,91.6,44,21,91,Cassava
+Mukono,First rains (Mar-May),Loamy,6.3,673,22.8,55.4,88,40,60,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,6.1,874,25.2,66.0,65,22,109,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,5.8,809,28.4,62.4,139,46,54,Maize
+Mukono,First rains (Mar-May),Loamy,6.5,819,25.3,87.5,43,59,103,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,6.0,992,25.5,67.3,129,40,84,Maize
+Mukono,First rains (Mar-May),Sandy,5.5,1293,27.1,86.1,54,22,113,Cassava
+Luweero,Second rains (Sep-Nov),Sandy,5.5,1029,28.9,68.1,70,28,115,Cassava
+Luweero,Second rains (Sep-Nov),Sandy,5.9,1209,31.8,70.8,38,15,109,Cassava
+Mukono,First rains (Mar-May),Sandy,5.7,1242,28.4,77.3,60,36,101,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.1,600,29.5,67.5,30,45,71,Groundnuts
+Wakiso,First rains (Mar-May),Sandy loam,5.8,966,23.7,66.1,47,41,91,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,5.3,991,25.4,61.6,56,47,93,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,5.8,1010,25.7,85.3,45,55,119,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.6,713,23.9,71.3,127,36,70,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.4,1384,31.1,67.3,55,50,101,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,6.1,858,18.4,60.2,63,38,115,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,5.6,1363,30.2,84.8,55,20,114,Cassava
+Wakiso,First rains (Mar-May),Sandy,5.1,1338,25.5,77.0,61,36,118,Cassava
+Mukono,First rains (Mar-May),Sandy loam,5.9,457,31.4,50.2,46,32,107,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,6.0,461,22.3,74.9,50,79,96,Beans
+Luweero,First rains (Mar-May),Sandy loam,4.9,1199,26.2,85.5,45,13,104,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,5.9,1249,32.2,90.1,53,14,89,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,7.4,471,20.4,56.4,39,76,98,Beans
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.1,978,31.8,82.2,30,22,112,Cassava
+Mukono,First rains (Mar-May),Sandy loam,6.0,555,29.5,50.5,26,38,103,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,5.8,1196,31.7,82.4,34,38,99,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.1,895,23.3,80.2,51,57,111,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,6.5,804,19.5,67.0,61,75,107,Beans
+Mukono,First rains (Mar-May),Loamy,5.8,880,19.6,86.9,33,31,120,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy,6.1,669,21.4,50.7,133,32,78,Groundnuts
+Luweero,Second rains (Sep-Nov),Clay loam,6.1,950,24.4,76.3,124,58,51,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,5.9,877,23.6,87.6,68,46,96,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,6.1,952,22.9,75.6,62,32,114,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy loam,5.7,1146,28.6,50.4,37,40,81,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy,5.6,1216,27.9,81.9,69,34,93,Cassava
+Mukono,Second rains (Sep-Nov),Clay loam,6.6,408,15.9,56.0,55,45,66,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,5.3,661,27.9,66.1,40,35,119,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy loam,6.0,1030,29.3,81.7,42,49,83,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,7.0,515,18.4,58.0,44,54,54,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,6.1,456,28.5,58.6,27,25,107,Groundnuts
+Wakiso,Second rains (Sep-Nov),Clay loam,6.2,539,17.8,75.0,33,67,94,Beans
+Mukono,First rains (Mar-May),Clay loam,7.0,469,20.7,78.7,31,48,79,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,6.2,962,25.8,70.3,38,48,91,Maize
+Mukono,Second rains (Sep-Nov),Loamy,6.3,1352,26.8,75.6,60,52,114,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy,4.8,471,29.4,86.7,35,11,78,Cassava
+Mukono,First rains (Mar-May),Clay loam,6.7,484,17.0,68.2,60,58,52,Beans
+Mukono,Second rains (Sep-Nov),Sandy,6.1,1284,27.7,80.1,29,26,107,Cassava
+Mukono,First rains (Mar-May),Loamy,7.1,735,21.9,73.8,115,61,55,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,6.0,716,32.5,50.5,45,23,118,Groundnuts
+Mukono,First rains (Mar-May),Sandy,6.2,634,24.1,60.2,32,46,101,Groundnuts
+Wakiso,First rains (Mar-May),Clay loam,6.7,745,21.5,69.9,88,40,55,Maize
+Mukono,First rains (Mar-May),Sandy,5.5,643,18.8,92.4,36,33,73,Cassava
+Mukono,First rains (Mar-May),Sandy loam,6.3,738,26.4,65.7,34,32,107,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,5.3,789,29.5,75.1,132,44,50,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,7.1,799,24.0,67.6,96,31,59,Maize
+Mukono,Second rains (Sep-Nov),Sandy,5.7,493,29.1,56.1,30,28,80,Groundnuts
+Luweero,Second rains (Sep-Nov),Clay loam,7.2,795,25.8,67.2,121,42,44,Maize
+Wakiso,First rains (Mar-May),Loamy,6.0,431,19.4,63.6,55,78,50,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,6.2,1251,28.6,90.5,69,34,80,Cassava
+Mukono,First rains (Mar-May),Sandy loam,5.7,1117,25.5,93.7,33,40,91,Cassava
+Luweero,First rains (Mar-May),Sandy loam,5.0,563,18.5,75.0,47,29,62,Cassava
+Mukono,First rains (Mar-May),Loamy,6.0,641,21.5,73.1,24,76,50,Beans
+Mukono,First rains (Mar-May),Loamy,6.5,924,21.0,75.7,56,41,94,Maize
+Mukono,Second rains (Sep-Nov),Loamy,5.9,995,24.5,71.7,59,53,114,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,6.2,494,31.3,45.9,44,36,83,Groundnuts
+Wakiso,Second rains (Sep-Nov),Clay loam,6.4,846,27.5,67.7,124,62,55,Maize
+Luweero,Second rains (Sep-Nov),Loamy,6.7,601,22.2,56.8,53,65,69,Beans
+Wakiso,First rains (Mar-May),Clay loam,6.0,958,24.8,60.9,50,35,107,Maize
+Luweero,First rains (Mar-May),Loamy,7.2,1139,28.3,63.2,34,79,107,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,6.4,710,26.6,56.6,48,45,70,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,5.6,488,24.3,71.7,52,18,80,Cassava
+Mukono,Second rains (Sep-Nov),Clay loam,6.9,863,29.9,57.2,103,80,58,Beans
+Luweero,First rains (Mar-May),Loamy,6.2,966,21.4,78.4,123,57,78,Maize
+Wakiso,Second rains (Sep-Nov),Sandy,5.1,1328,30.9,83.4,34,37,81,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.2,924,22.5,94.3,139,37,55,Cassava
+Wakiso,First rains (Mar-May),Sandy loam,5.8,528,24.8,58.9,22,42,108,Groundnuts
+Wakiso,First rains (Mar-May),Clay loam,6.5,995,21.8,65.3,117,61,44,Maize
+Luweero,First rains (Mar-May),Sandy loam,6.0,1026,19.4,84.0,51,47,107,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,6.9,795,23.9,73.7,123,58,47,Maize
+Wakiso,First rains (Mar-May),Sandy loam,6.0,938,29.9,82.6,80,39,67,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,5.8,1371,29.7,82.3,43,19,116,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy,6.2,549,28.0,66.6,34,44,118,Groundnuts
+Luweero,First rains (Mar-May),Sandy,4.9,1283,32.7,94.9,63,21,117,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,5.7,753,19.4,64.4,42,29,105,Sweet potatoes
+Mukono,First rains (Mar-May),Clay loam,7.3,473,18.4,79.0,24,67,98,Beans
+Mukono,Second rains (Sep-Nov),Loamy,7.5,551,15.7,56.6,28,47,88,Beans
+Mukono,Second rains (Sep-Nov),Clay loam,6.9,422,18.2,73.7,27,43,62,Maize
+Wakiso,First rains (Mar-May),Sandy,5.7,562,29.5,64.5,54,33,96,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,5.5,644,29.1,62.0,33,40,86,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,5.0,1301,27.1,66.0,29,35,112,Cassava
+Luweero,First rains (Mar-May),Loamy,6.2,517,31.8,80.7,27,27,71,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,5.9,1130,32.6,80.7,68,31,80,Cassava
+Luweero,First rains (Mar-May),Loamy,6.8,888,19.3,67.5,34,63,94,Maize
+Luweero,First rains (Mar-May),Clay loam,6.6,842,28.5,72.8,108,30,64,Maize
+Mukono,First rains (Mar-May),Sandy loam,5.6,508,29.7,52.2,40,24,94,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.8,665,21.0,73.2,140,64,54,Maize
+Wakiso,First rains (Mar-May),Loamy,6.8,871,27.8,75.7,134,55,80,Maize
+Luweero,First rains (Mar-May),Sandy,5.6,452,31.7,62.6,53,37,88,Groundnuts
+Mukono,First rains (Mar-May),Loamy,6.4,764,23.7,61.3,111,61,56,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.8,1393,28.0,50.0,61,24,87,Groundnuts
+Luweero,First rains (Mar-May),Loamy,6.7,1235,28.5,61.1,35,63,108,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,5.6,982,24.7,93.3,65,11,99,Cassava
+Luweero,Second rains (Sep-Nov),Clay loam,7.5,426,17.2,63.9,65,62,51,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,5.3,991,24.7,70.1,48,59,106,Sweet potatoes
+Wakiso,First rains (Mar-May),Clay loam,6.2,1253,32.3,60.1,31,64,102,Maize
+Mukono,First rains (Mar-May),Sandy,6.0,1178,29.1,65.2,67,29,98,Cassava
+Mukono,First rains (Mar-May),Clay loam,6.0,498,22.0,72.2,57,69,77,Beans
+Wakiso,First rains (Mar-May),Clay loam,7.3,639,28.7,65.7,37,53,93,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,5.9,701,30.8,52.4,27,41,94,Groundnuts
+Luweero,First rains (Mar-May),Clay loam,6.8,530,22.4,70.5,50,71,65,Beans
+Mukono,First rains (Mar-May),Loamy,7.0,588,15.3,68.8,62,65,75,Beans
+Mukono,First rains (Mar-May),Loamy,6.9,701,25.2,74.4,41,34,75,Maize
+Luweero,Second rains (Sep-Nov),Clay loam,6.7,637,21.4,77.2,34,59,69,Beans
+Mukono,First rains (Mar-May),Clay loam,6.8,552,22.9,71.3,56,69,95,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,5.4,819,24.0,66.0,30,26,116,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,7.3,456,17.6,66.8,39,62,99,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,5.6,531,24.4,61.0,55,40,78,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,5.2,440,17.7,67.7,56,57,69,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy,5.6,1113,30.5,53.5,70,22,90,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,6.4,765,22.7,63.2,96,30,61,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,6.4,880,26.0,63.0,114,64,55,Maize
+Mukono,First rains (Mar-May),Sandy loam,5.2,726,24.9,80.5,55,47,72,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.2,984,22.4,83.5,40,30,92,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,7.3,733,24.4,74.0,32,71,109,Beans
+Wakiso,First rains (Mar-May),Clay loam,6.8,632,15.3,70.5,38,77,73,Beans
+Mukono,First rains (Mar-May),Sandy,5.0,1137,25.4,93.4,49,37,119,Cassava
+Wakiso,First rains (Mar-May),Loamy,6.1,797,20.8,80.7,45,32,114,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,5.4,852,23.5,61.3,48,54,118,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,5.7,995,23.4,83.2,49,39,103,Sweet potatoes
+Luweero,First rains (Mar-May),Clay loam,6.8,570,19.1,78.5,50,60,51,Beans
+Wakiso,First rains (Mar-May),Sandy,5.9,1015,29.4,63.2,48,32,86,Groundnuts
+Luweero,First rains (Mar-May),Loamy,6.1,670,29.5,65.1,90,32,78,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,5.4,899,23.3,63.1,37,30,106,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,5.4,1011,31.7,89.6,36,31,119,Cassava
+Mukono,Second rains (Sep-Nov),Clay loam,6.7,609,17.5,74.0,59,80,57,Beans
+Luweero,First rains (Mar-May),Sandy loam,6.2,751,19.7,68.9,37,59,97,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,5.9,791,27.4,60.7,135,46,48,Groundnuts
+Wakiso,Second rains (Sep-Nov),Loamy,6.9,761,28.2,70.0,102,40,49,Maize
+Mukono,Second rains (Sep-Nov),Loamy,6.7,973,25.9,65.4,102,67,85,Beans
+Mukono,First rains (Mar-May),Loamy,6.3,802,20.8,67.1,61,29,119,Sweet potatoes
+Wakiso,First rains (Mar-May),Clay loam,6.0,762,22.7,57.6,115,58,79,Maize
+Wakiso,First rains (Mar-May),Clay loam,6.1,474,16.9,70.5,43,47,90,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,7.2,439,15.8,67.6,35,61,84,Beans
+Luweero,Second rains (Sep-Nov),Loamy,6.2,921,20.5,61.1,40,51,115,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,7.5,409,22.9,76.2,41,74,97,Beans
+Wakiso,First rains (Mar-May),Clay loam,6.7,629,21.5,57.6,52,77,56,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,6.4,1305,26.6,71.2,50,53,114,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.6,924,26.9,80.9,128,50,53,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy,5.6,588,27.5,81.7,28,18,119,Cassava
+Mukono,First rains (Mar-May),Loamy,6.8,469,15.2,75.4,57,68,58,Beans
+Wakiso,Second rains (Sep-Nov),Clay loam,7.1,771,21.8,60.6,132,44,60,Maize
+Mukono,Second rains (Sep-Nov),Clay loam,6.0,1178,32.5,61.4,41,74,100,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,5.5,558,16.0,62.1,33,60,62,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,5.4,754,29.9,79.0,117,26,69,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy loam,5.7,905,18.9,72.8,43,48,94,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy,5.6,1367,26.3,81.5,26,13,99,Cassava
+Wakiso,First rains (Mar-May),Sandy,5.4,1339,30.6,67.5,28,16,86,Cassava
+Luweero,Second rains (Sep-Nov),Sandy,5.8,747,32.5,48.1,36,51,91,Groundnuts
+Mukono,First rains (Mar-May),Sandy,6.3,716,32.3,61.5,20,27,90,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,5.7,903,29.7,50.2,107,43,45,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,5.5,490,29.1,65.2,20,23,115,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy,5.5,467,25.2,51.4,47,52,82,Groundnuts
+Luweero,First rains (Mar-May),Loamy,7.2,740,22.7,58.1,116,44,65,Maize
+Luweero,First rains (Mar-May),Loamy,6.3,491,26.1,55.7,54,56,111,Beans
+Wakiso,First rains (Mar-May),Loamy,5.5,975,23.3,80.6,53,50,95,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,6.5,1144,25.3,79.0,68,56,84,Maize
+Mukono,Second rains (Sep-Nov),Sandy,5.3,1042,22.7,77.9,56,27,92,Cassava
+Wakiso,First rains (Mar-May),Sandy loam,5.7,833,27.9,71.1,134,38,69,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.7,614,20.8,66.8,53,53,71,Beans
+Wakiso,First rains (Mar-May),Sandy loam,6.1,839,24.7,81.1,33,35,99,Cassava
+Luweero,First rains (Mar-May),Loamy,5.3,615,17.3,88.8,56,58,96,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy,4.8,1086,32.0,85.7,60,28,87,Cassava
+Luweero,Second rains (Sep-Nov),Sandy,6.1,1130,28.7,80.9,32,18,90,Cassava
+Luweero,Second rains (Sep-Nov),Clay loam,6.5,1015,23.3,72.1,32,57,98,Maize
+Mukono,First rains (Mar-May),Sandy loam,5.8,799,24.3,84.2,41,57,116,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,6.1,1094,28.8,82.8,45,22,84,Cassava
+Mukono,Second rains (Sep-Nov),Clay loam,7.0,562,17.2,64.3,51,67,52,Beans
+Mukono,Second rains (Sep-Nov),Clay loam,6.5,471,16.1,68.7,41,65,72,Beans
+Mukono,First rains (Mar-May),Loamy,6.3,819,23.9,63.1,61,25,114,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,5.7,796,23.0,87.4,119,18,79,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,6.3,570,18.1,64.1,45,66,57,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,7.1,589,22.5,77.7,40,65,83,Beans
+Luweero,First rains (Mar-May),Clay loam,6.9,898,22.9,58.8,68,52,105,Beans
+Mukono,First rains (Mar-May),Loamy,6.2,615,16.8,67.6,31,63,100,Beans
+Wakiso,First rains (Mar-May),Sandy,5.8,576,24.9,56.3,38,21,83,Groundnuts
+Luweero,First rains (Mar-May),Loamy,5.4,955,19.7,84.7,32,47,93,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,6.4,993,21.7,65.5,70,24,111,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.9,1046,25.7,85.5,59,31,114,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,7.3,454,15.9,79.3,34,50,94,Beans
+Luweero,Second rains (Sep-Nov),Loamy,6.6,517,19.7,67.5,25,61,89,Beans
+Luweero,First rains (Mar-May),Loamy,7.2,962,26.9,58.1,129,55,73,Beans
+Mukono,Second rains (Sep-Nov),Loamy,5.9,768,24.5,78.5,36,60,103,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy,5.6,1193,30.2,73.6,61,27,113,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,6.2,989,28.0,72.9,122,58,60,Maize
+Mukono,First rains (Mar-May),Clay loam,6.0,610,32.2,69.2,45,44,110,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,5.9,427,16.9,61.8,57,31,67,Maize
+Mukono,First rains (Mar-May),Sandy loam,5.8,664,31.3,56.9,50,22,79,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,5.9,576,15.8,85.4,21,50,76,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,5.8,771,27.8,56.6,105,55,79,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,6.8,878,29.9,80.0,110,31,63,Maize
+Luweero,First rains (Mar-May),Loamy,7.5,732,29.2,62.0,120,45,69,Beans
+Luweero,First rains (Mar-May),Sandy loam,6.0,682,29.9,62.5,21,49,90,Groundnuts
+Luweero,First rains (Mar-May),Sandy,6.1,457,27.0,61.9,54,23,119,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,5.6,1218,26.5,66.2,64,46,103,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,6.0,996,25.4,63.9,111,54,72,Beans
+Wakiso,First rains (Mar-May),Clay loam,6.2,1157,28.4,56.3,41,54,111,Maize
+Wakiso,First rains (Mar-May),Sandy loam,5.8,994,20.1,66.9,53,51,100,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,5.4,966,29.4,66.9,39,34,118,Cassava
+Luweero,Second rains (Sep-Nov),Clay loam,5.9,830,25.3,78.0,100,47,65,Maize
+Luweero,Second rains (Sep-Nov),Sandy,5.8,1221,27.7,72.8,29,17,109,Cassava
+Luweero,First rains (Mar-May),Clay loam,6.4,491,17.8,68.1,21,65,95,Beans
+Wakiso,Second rains (Sep-Nov),Clay loam,7.0,611,22.9,65.5,30,74,70,Beans
+Luweero,Second rains (Sep-Nov),Clay loam,7.1,855,27.0,65.9,120,57,57,Maize
+Wakiso,Second rains (Sep-Nov),Sandy,5.1,1390,32.9,71.3,56,29,92,Cassava
+Wakiso,First rains (Mar-May),Sandy,5.8,977,29.3,81.4,58,33,115,Cassava
+Luweero,First rains (Mar-May),Sandy,6.1,674,25.6,68.3,42,39,79,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,6.2,796,20.5,86.0,58,41,105,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,5.2,607,15.9,82.3,64,14,52,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,6.0,815,18.0,67.1,40,39,95,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,6.1,544,18.3,75.3,40,78,67,Beans
+Luweero,First rains (Mar-May),Loamy,6.5,547,20.0,72.2,30,63,96,Beans
+Luweero,Second rains (Sep-Nov),Sandy,5.9,924,24.8,89.0,119,22,83,Cassava
+Luweero,First rains (Mar-May),Loamy,6.0,654,30.7,79.2,34,41,116,Maize
+Mukono,Second rains (Sep-Nov),Loamy,5.5,823,19.5,78.9,50,38,94,Sweet potatoes
+Mukono,First rains (Mar-May),Loamy,6.3,456,25.4,71.7,48,67,101,Beans
+Luweero,First rains (Mar-May),Loamy,6.7,449,21.9,75.6,62,77,67,Beans
+Wakiso,First rains (Mar-May),Loamy,7.0,931,24.5,62.2,94,54,69,Maize
+Mukono,First rains (Mar-May),Sandy loam,6.1,1391,32.1,66.5,62,38,92,Cassava
+Wakiso,First rains (Mar-May),Loamy,7.5,563,20.3,68.2,58,53,67,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,6.4,590,18.7,88.7,31,26,88,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,6.5,764,25.8,76.2,109,53,49,Maize
+Luweero,Second rains (Sep-Nov),Clay loam,6.6,413,20.9,58.8,27,67,63,Beans
+Wakiso,Second rains (Sep-Nov),Clay loam,7.2,906,24.3,59.4,99,43,50,Maize
+Luweero,First rains (Mar-May),Loamy,6.0,797,26.6,78.3,97,65,69,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,6.0,536,25.6,67.0,48,25,106,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy,5.9,475,31.5,59.0,48,38,80,Groundnuts
+Mukono,First rains (Mar-May),Sandy,6.4,731,32.6,55.6,45,29,110,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,4.9,1132,28.2,84.5,46,33,102,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,6.1,933,24.9,65.2,37,53,97,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,6.4,551,18.3,62.9,38,77,56,Beans
+Mukono,Second rains (Sep-Nov),Loamy,6.4,827,24.9,70.9,37,30,101,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,6.5,837,22.4,56.2,106,31,49,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy loam,5.4,537,18.9,85.5,36,60,87,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.4,620,18.0,66.2,62,59,83,Beans
+Wakiso,First rains (Mar-May),Loamy,6.7,407,19.9,72.0,32,49,88,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,6.7,471,16.0,67.5,63,80,61,Beans
+Luweero,First rains (Mar-May),Clay loam,7.4,873,23.3,66.4,73,70,113,Beans
+Luweero,First rains (Mar-May),Loamy,6.1,934,25.2,74.3,30,45,100,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy,5.8,650,30.7,56.8,23,46,111,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy,5.1,1285,32.6,76.4,57,14,97,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,6.1,647,21.3,78.4,29,77,51,Beans
+Luweero,First rains (Mar-May),Clay loam,6.0,513,19.9,66.5,20,49,73,Beans
+Luweero,Second rains (Sep-Nov),Loamy,7.2,418,15.1,58.1,35,74,57,Beans
+Wakiso,First rains (Mar-May),Sandy,6.1,466,26.9,60.7,33,52,104,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,5.9,961,22.0,64.2,47,32,92,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.5,963,22.0,78.0,30,50,90,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,5.6,817,23.4,67.9,37,10,114,Cassava
+Mukono,First rains (Mar-May),Loamy,6.9,730,29.2,67.5,89,57,62,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,5.6,653,30.4,58.1,41,48,82,Groundnuts
+Wakiso,First rains (Mar-May),Sandy loam,5.8,657,27.9,65.1,55,55,109,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy loam,5.0,1316,29.1,90.5,57,35,83,Cassava
+Luweero,Second rains (Sep-Nov),Sandy,5.8,620,27.6,85.8,48,36,70,Cassava
+Wakiso,Second rains (Sep-Nov),Clay loam,6.6,701,32.9,58.5,38,46,112,Maize
+Wakiso,First rains (Mar-May),Clay loam,7.4,562,22.4,65.4,23,45,61,Beans
+Mukono,First rains (Mar-May),Clay loam,6.4,552,22.2,69.2,22,51,93,Beans
+Wakiso,First rains (Mar-May),Sandy loam,5.1,1271,32.8,81.5,47,31,116,Cassava
+Luweero,Second rains (Sep-Nov),Clay loam,5.8,727,27.4,69.1,116,47,61,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.4,1259,31.7,79.9,31,32,88,Cassava
+Luweero,First rains (Mar-May),Sandy loam,6.0,548,32.5,57.7,29,50,94,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,6.8,564,22.8,73.6,47,49,69,Beans
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.8,739,25.8,57.5,50,38,100,Groundnuts
+Luweero,First rains (Mar-May),Sandy,6.3,514,31.5,50.5,49,45,116,Groundnuts
+Mukono,Second rains (Sep-Nov),Clay loam,6.5,1284,29.7,71.3,26,40,115,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,6.4,870,22.9,68.4,70,50,103,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy loam,6.4,913,24.6,79.7,74,53,102,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,4.9,1244,30.1,76.1,52,24,93,Cassava
+Luweero,First rains (Mar-May),Sandy loam,5.8,493,33.0,45.8,41,41,73,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,5.6,468,16.2,64.2,36,50,95,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy,6.0,514,32.3,69.4,26,30,117,Groundnuts
+Wakiso,First rains (Mar-May),Sandy loam,5.0,1214,31.7,93.0,69,35,92,Cassava
+Mukono,First rains (Mar-May),Sandy loam,5.5,887,22.3,70.0,59,53,97,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy,5.7,961,29.0,69.6,68,31,81,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,6.4,716,29.1,61.3,109,55,68,Maize
+Mukono,First rains (Mar-May),Sandy loam,5.7,899,23.5,52.8,117,27,50,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,7.3,438,21.2,58.7,41,77,90,Beans
+Mukono,Second rains (Sep-Nov),Sandy,5.8,1015,32.4,57.8,70,42,81,Groundnuts
+Wakiso,Second rains (Sep-Nov),Loamy,6.9,1109,32.8,77.3,54,54,111,Maize
+Wakiso,First rains (Mar-May),Clay loam,6.7,576,21.2,66.5,56,48,79,Maize
+Luweero,Second rains (Sep-Nov),Clay loam,6.0,639,19.7,74.5,26,58,66,Beans
+Wakiso,First rains (Mar-May),Sandy loam,6.0,1215,25.7,69.8,60,12,105,Cassava
+Mukono,First rains (Mar-May),Sandy loam,5.8,1349,29.6,68.5,57,10,108,Cassava
+Luweero,First rains (Mar-May),Sandy loam,6.5,1361,29.7,66.5,27,60,91,Sweet potatoes
+Mukono,First rains (Mar-May),Loamy,6.9,772,26.2,58.5,134,39,84,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.7,867,23.8,71.4,51,47,119,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,7.1,750,29.3,55.6,116,49,46,Maize
+Luweero,Second rains (Sep-Nov),Loamy,6.5,882,23.9,81.0,60,59,112,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.6,1310,28.8,70.8,57,12,106,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy,5.6,991,22.8,48.4,113,42,85,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy loam,6.2,486,30.1,67.0,41,23,119,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,6.2,834,25.1,62.3,86,26,40,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,5.9,563,27.8,48.2,31,35,71,Groundnuts
+Mukono,First rains (Mar-May),Sandy,5.9,665,25.6,59.5,35,35,88,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy loam,6.6,561,30.7,60.1,49,40,103,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,6.7,1068,27.8,63.7,38,55,98,Maize
+Mukono,First rains (Mar-May),Loamy,6.7,430,19.1,72.4,26,57,79,Maize
+Wakiso,First rains (Mar-May),Loamy,7.1,543,15.7,76.1,44,64,58,Beans
+Wakiso,First rains (Mar-May),Clay loam,7.3,1014,18.9,69.4,49,61,94,Beans
+Luweero,Second rains (Sep-Nov),Clay loam,6.8,982,22.1,76.3,133,52,45,Maize
+Mukono,Second rains (Sep-Nov),Clay loam,6.9,684,22.8,73.6,107,30,49,Maize
+Luweero,First rains (Mar-May),Clay loam,6.4,452,19.7,60.8,40,66,53,Beans
+Mukono,First rains (Mar-May),Loamy,6.8,710,21.8,59.6,133,43,85,Maize
+Luweero,First rains (Mar-May),Sandy loam,6.0,637,28.0,63.9,34,54,70,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,7.0,725,25.8,74.5,128,38,76,Maize
+Luweero,First rains (Mar-May),Clay loam,6.9,909,25.2,58.8,140,59,82,Maize
+Mukono,Second rains (Sep-Nov),Sandy,5.7,541,28.8,64.9,43,34,93,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy,5.8,615,27.3,67.7,37,30,88,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,6.4,542,29.4,55.2,53,44,84,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.5,1082,30.7,80.2,45,51,90,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy,6.2,459,29.8,63.4,55,44,99,Groundnuts
+Wakiso,First rains (Mar-May),Clay loam,6.9,744,24.3,62.9,134,41,47,Maize
+Mukono,First rains (Mar-May),Sandy loam,5.4,973,21.8,61.4,38,54,120,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,6.0,516,22.6,62.0,46,79,87,Beans
+Wakiso,First rains (Mar-May),Sandy,5.6,494,21.5,63.0,32,38,98,Groundnuts
+Mukono,First rains (Mar-May),Sandy,4.8,961,18.9,81.4,31,36,111,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,6.1,773,19.8,83.8,38,38,103,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,5.8,457,28.6,47.1,30,29,91,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,6.0,527,21.5,58.2,20,45,56,Beans
+Luweero,First rains (Mar-May),Sandy loam,6.0,1058,27.7,86.1,66,34,93,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,6.3,515,25.1,56.6,24,21,89,Groundnuts
+Luweero,Second rains (Sep-Nov),Clay loam,7.4,488,27.1,72.5,20,52,105,Beans
+Mukono,First rains (Mar-May),Loamy,6.1,603,16.4,75.5,37,48,86,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,6.0,792,19.5,80.5,59,55,118,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,5.7,964,22.6,72.7,67,54,120,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,5.5,475,31.5,70.1,20,22,100,Cassava
+Luweero,Second rains (Sep-Nov),Clay loam,6.7,760,28.1,68.7,92,45,64,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,5.9,553,24.1,69.6,44,51,100,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,6.5,889,23.1,63.3,94,38,82,Maize
+Wakiso,First rains (Mar-May),Sandy,5.9,784,25.4,64.6,81,20,82,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.2,628,18.0,63.0,21,43,94,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.4,743,26.5,78.5,99,45,55,Maize
+Wakiso,Second rains (Sep-Nov),Clay loam,6.4,447,17.7,72.6,34,37,85,Maize
+Mukono,First rains (Mar-May),Sandy,5.7,723,31.2,48.3,30,48,108,Groundnuts
+Mukono,Second rains (Sep-Nov),Clay loam,6.9,889,26.3,64.1,83,57,72,Beans
+Luweero,First rains (Mar-May),Loamy,6.3,1342,29.8,59.4,69,65,96,Beans
+Mukono,First rains (Mar-May),Sandy loam,5.7,482,24.1,62.9,51,34,83,Groundnuts
+Luweero,First rains (Mar-May),Sandy,5.5,687,25.5,47.3,29,53,102,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,5.9,993,25.2,77.4,118,40,61,Maize
+Mukono,Second rains (Sep-Nov),Loamy,5.3,934,22.0,67.1,37,46,99,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.5,527,24.4,67.0,38,33,118,Maize
+Wakiso,First rains (Mar-May),Clay loam,6.9,981,23.3,69.8,83,33,63,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,5.5,965,28.2,92.9,69,21,107,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,7.1,947,28.6,60.7,92,48,42,Maize
+Mukono,First rains (Mar-May),Sandy,6.1,580,30.1,48.4,31,32,92,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,7.0,670,28.2,78.2,87,57,78,Maize
+Wakiso,First rains (Mar-May),Loamy,6.9,541,21.6,60.9,34,55,67,Beans
+Mukono,Second rains (Sep-Nov),Sandy,5.0,1383,28.6,75.6,26,10,111,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.3,1061,32.7,90.8,40,34,103,Cassava
+Luweero,First rains (Mar-May),Sandy loam,6.4,942,25.2,90.0,59,42,101,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy,5.5,1193,25.1,93.8,39,33,103,Cassava
+Wakiso,Second rains (Sep-Nov),Clay loam,6.9,878,23.1,76.4,65,52,99,Maize
+Luweero,Second rains (Sep-Nov),Loamy,7.0,565,15.9,75.8,32,50,58,Maize
+Mukono,Second rains (Sep-Nov),Sandy,6.0,1264,25.2,88.3,43,23,100,Cassava
+Mukono,First rains (Mar-May),Loamy,6.3,948,23.7,69.8,132,46,58,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,5.9,767,25.4,61.7,37,58,103,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,6.5,909,27.6,74.6,137,50,60,Maize
+Wakiso,Second rains (Sep-Nov),Clay loam,6.0,468,18.7,69.9,54,64,96,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,5.8,899,24.6,84.4,70,55,119,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.8,604,19.1,66.9,60,74,94,Beans
+Luweero,Second rains (Sep-Nov),Clay loam,6.4,779,24.8,58.0,117,61,76,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,6.7,482,24.1,61.2,33,42,93,Maize
+Wakiso,First rains (Mar-May),Loamy,7.0,637,21.6,61.9,21,75,52,Beans
+Mukono,First rains (Mar-May),Loamy,7.4,549,18.3,69.7,24,55,53,Beans
+Luweero,First rains (Mar-May),Sandy,5.6,453,25.6,65.3,53,24,96,Groundnuts
+Luweero,Second rains (Sep-Nov),Clay loam,7.2,556,27.7,59.2,29,71,112,Beans
+Luweero,First rains (Mar-May),Clay loam,5.8,771,21.2,59.1,84,53,73,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,5.9,561,27.9,45.9,55,39,89,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.4,695,28.1,48.0,49,41,99,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,6.0,563,32.0,64.3,47,38,74,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.0,1152,31.2,76.0,68,23,105,Cassava
+Luweero,Second rains (Sep-Nov),Clay loam,6.8,848,27.8,79.6,89,45,82,Maize
+Luweero,First rains (Mar-May),Loamy,7.1,928,23.1,69.8,129,50,50,Beans
+Luweero,Second rains (Sep-Nov),Loamy,6.0,906,25.0,68.8,132,64,70,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,5.3,798,20.5,72.1,31,38,104,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy,5.7,972,30.7,72.2,37,23,82,Cassava
+Mukono,First rains (Mar-May),Loamy,5.7,845,23.9,66.5,33,34,110,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,7.3,887,21.8,69.8,91,52,40,Beans
+Wakiso,First rains (Mar-May),Sandy loam,5.6,987,19.8,80.9,51,33,116,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,5.2,998,28.3,74.6,98,49,68,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,5.8,681,26.6,60.5,41,48,85,Groundnuts
+Luweero,First rains (Mar-May),Clay loam,7.4,435,20.7,70.0,65,47,85,Beans
+Mukono,First rains (Mar-May),Clay loam,6.0,720,26.9,73.1,91,51,84,Maize
+Mukono,Second rains (Sep-Nov),Loamy,5.7,619,15.9,74.5,25,47,93,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,6.3,848,24.7,75.6,89,64,51,Maize
+Mukono,First rains (Mar-May),Loamy,6.6,920,28.2,57.8,129,78,67,Beans
+Mukono,First rains (Mar-May),Clay loam,6.9,831,25.4,68.2,103,49,77,Maize
+Luweero,Second rains (Sep-Nov),Loamy,5.4,781,18.8,79.8,46,33,108,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,5.7,885,22.6,70.0,35,47,90,Groundnuts
+Wakiso,Second rains (Sep-Nov),Loamy,6.5,857,21.2,67.9,103,57,55,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.9,1267,31.0,72.3,26,16,96,Cassava
+Mukono,Second rains (Sep-Nov),Sandy,5.4,1309,31.9,72.1,33,19,104,Cassava
+Luweero,Second rains (Sep-Nov),Clay loam,5.9,789,29.3,70.8,103,36,40,Maize
+Mukono,First rains (Mar-May),Clay loam,6.1,542,19.7,76.2,48,47,50,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.9,469,25.9,48.9,23,24,112,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,6.6,570,18.1,62.9,22,65,75,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,5.8,1151,26.3,73.9,27,10,100,Cassava
+Wakiso,First rains (Mar-May),Loamy,6.6,1061,31.9,62.4,68,52,117,Beans
+Mukono,First rains (Mar-May),Clay loam,7.3,567,19.5,77.1,40,52,84,Beans
+Mukono,Second rains (Sep-Nov),Sandy,5.5,668,25.9,61.4,26,46,91,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy,6.1,597,20.4,52.5,57,31,67,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy,5.7,637,28.6,64.7,21,53,103,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,5.3,817,18.7,63.8,47,30,97,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,4.9,966,28.1,92.9,62,32,102,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,6.0,1100,25.7,73.4,25,36,101,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,7.0,662,24.4,56.2,136,43,45,Maize
+Wakiso,First rains (Mar-May),Loamy,7.1,913,25.9,62.1,105,42,81,Maize
+Mukono,First rains (Mar-May),Sandy loam,6.0,665,30.8,66.2,32,33,110,Groundnuts
+Wakiso,First rains (Mar-May),Clay loam,6.6,999,27.3,69.9,88,32,58,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,7.0,528,21.8,65.8,53,74,89,Beans
+Wakiso,Second rains (Sep-Nov),Sandy,5.0,934,24.2,78.8,116,21,57,Cassava
+Luweero,First rains (Mar-May),Sandy loam,6.1,428,20.0,66.9,27,39,68,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,5.8,1195,31.5,90.2,60,14,104,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,5.9,728,22.2,88.7,87,48,63,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.8,853,22.2,62.3,69,46,114,Beans
+Wakiso,First rains (Mar-May),Sandy loam,5.6,690,24.3,45.7,49,36,73,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,5.7,1081,27.4,51.5,70,36,115,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy,5.8,1278,30.8,71.0,47,26,98,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,5.9,1353,31.6,70.5,47,14,83,Cassava
+Mukono,First rains (Mar-May),Sandy,5.2,1007,31.0,92.7,57,34,97,Cassava
+Luweero,Second rains (Sep-Nov),Clay loam,6.9,522,18.9,79.2,37,72,98,Beans
+Mukono,First rains (Mar-May),Loamy,5.8,771,25.2,81.9,40,40,113,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy,6.1,1319,31.5,83.5,68,37,107,Cassava
+Mukono,First rains (Mar-May),Loamy,6.4,1013,20.6,80.4,48,55,117,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.1,707,32.2,60.3,32,46,114,Maize
+Wakiso,First rains (Mar-May),Sandy,5.8,858,23.7,49.0,69,45,94,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,6.4,940,18.1,87.4,54,34,116,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy,6.1,592,28.8,46.7,30,52,93,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,5.4,1056,27.2,66.4,26,26,89,Cassava
+Mukono,First rains (Mar-May),Sandy,6.2,1356,25.2,65.5,62,21,85,Cassava
+Wakiso,Second rains (Sep-Nov),Clay loam,6.5,690,21.6,76.0,130,32,43,Maize
+Mukono,Second rains (Sep-Nov),Clay loam,6.1,752,29.7,72.7,115,51,49,Maize
+Mukono,First rains (Mar-May),Sandy,6.6,602,28.2,63.7,35,51,89,Groundnuts
+Wakiso,Second rains (Sep-Nov),Loamy,5.7,874,18.8,61.1,35,33,106,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,5.9,728,25.1,65.3,94,32,48,Maize
+Wakiso,First rains (Mar-May),Clay loam,6.5,824,26.6,78.2,136,47,84,Maize
+Mukono,First rains (Mar-May),Loamy,6.0,996,21.2,79.8,69,34,120,Maize
+Wakiso,First rains (Mar-May),Loamy,6.4,978,25.5,86.9,30,29,92,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Clay loam,6.3,558,18.0,78.1,20,69,89,Beans
+Luweero,First rains (Mar-May),Sandy loam,5.7,860,19.1,70.7,43,59,103,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,6.5,735,25.5,68.9,54,64,80,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.8,1063,30.1,80.3,31,39,111,Cassava
+Wakiso,First rains (Mar-May),Loamy,7.1,657,26.4,74.1,127,62,53,Maize
+Wakiso,First rains (Mar-May),Sandy loam,5.6,795,20.5,82.8,71,25,116,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,5.2,963,27.5,71.1,66,25,102,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,6.7,844,28.1,71.6,104,44,59,Maize
+Wakiso,First rains (Mar-May),Clay loam,6.2,575,31.9,56.4,22,52,80,Beans
+Wakiso,First rains (Mar-May),Sandy,5.6,741,32.3,53.1,20,36,83,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,6.3,976,25.2,55.3,135,53,56,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,7.2,715,23.7,55.8,112,44,58,Maize
+Mukono,First rains (Mar-May),Clay loam,6.6,596,22.3,69.8,28,48,65,Beans
+Mukono,Second rains (Sep-Nov),Loamy,6.9,995,27.0,72.8,114,80,61,Beans
+Mukono,First rains (Mar-May),Sandy,5.0,1016,29.8,88.4,25,28,108,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,6.2,752,25.1,75.9,82,60,51,Sweet potatoes
+Luweero,First rains (Mar-May),Clay loam,6.7,525,15.7,71.7,50,60,94,Beans
+Mukono,First rains (Mar-May),Loamy,5.8,826,19.9,77.2,39,25,113,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,5.5,708,29.6,63.6,47,37,99,Groundnuts
+Wakiso,Second rains (Sep-Nov),Loamy,7.1,462,22.0,62.7,24,65,60,Beans
+Wakiso,Second rains (Sep-Nov),Sandy,5.5,528,25.4,66.1,37,54,74,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy loam,6.3,972,22.7,73.2,31,52,112,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,6.5,778,23.0,60.2,125,53,74,Maize
+Luweero,Second rains (Sep-Nov),Loamy,6.7,492,17.2,73.2,27,48,65,Beans
+Wakiso,Second rains (Sep-Nov),Sandy,5.7,1076,26.1,93.8,53,35,99,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,5.6,1020,31.6,63.6,30,45,118,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy loam,5.8,1071,29.5,86.4,46,44,82,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,6.2,1106,28.6,56.4,63,21,101,Groundnuts
+Mukono,Second rains (Sep-Nov),Clay loam,6.5,438,20.8,69.5,62,64,60,Beans
+Wakiso,First rains (Mar-May),Loamy,6.6,628,19.3,70.6,28,58,60,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,5.3,794,25.5,62.0,50,46,90,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.5,558,28.9,57.9,42,42,116,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,5.3,1092,30.6,89.6,63,16,97,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,4.9,1038,32.5,87.2,54,17,113,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,5.1,805,25.8,87.1,102,39,71,Cassava
+Luweero,Second rains (Sep-Nov),Sandy,6.1,585,24.7,64.7,47,24,78,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.2,997,24.1,71.5,52,45,109,Sweet potatoes
+Mukono,First rains (Mar-May),Clay loam,6.5,541,21.1,70.9,46,49,54,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.3,1059,32.7,54.5,25,38,81,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.4,728,29.4,53.9,20,35,111,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,5.6,1075,31.0,80.5,60,27,87,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,7.4,541,20.6,58.7,43,64,57,Beans
+Mukono,Second rains (Sep-Nov),Sandy,5.6,741,30.3,52.1,51,43,80,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy,6.4,550,30.0,54.2,39,40,72,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,7.2,613,16.2,69.6,50,55,89,Beans
+Mukono,Second rains (Sep-Nov),Sandy,5.6,1112,29.3,65.1,32,26,114,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy,5.2,974,25.0,90.1,51,20,88,Cassava
+Mukono,First rains (Mar-May),Sandy,5.2,995,22.2,77.7,72,30,91,Cassava
+Wakiso,First rains (Mar-May),Clay loam,6.0,692,32.4,70.2,46,35,106,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.5,652,30.1,69.2,39,11,93,Cassava
+Mukono,Second rains (Sep-Nov),Clay loam,7.2,416,17.0,60.8,37,50,100,Beans
+Wakiso,First rains (Mar-May),Sandy loam,5.3,1322,25.5,73.9,60,12,83,Cassava
+Mukono,First rains (Mar-May),Sandy loam,5.9,784,22.6,68.3,127,33,44,Cassava
+Mukono,First rains (Mar-May),Clay loam,5.8,563,21.6,59.2,55,30,57,Maize
+Wakiso,First rains (Mar-May),Loamy,7.2,615,16.7,56.1,43,59,97,Beans
+Luweero,Second rains (Sep-Nov),Sandy,5.3,878,25.9,68.4,71,32,111,Cassava
+Luweero,First rains (Mar-May),Sandy loam,5.7,1332,25.9,92.7,63,38,86,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,6.0,863,29.6,91.2,140,20,46,Cassava
+Wakiso,First rains (Mar-May),Loamy,5.5,949,22.4,74.8,45,59,113,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,7.1,628,21.4,64.8,38,49,74,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,7.2,537,19.9,56.5,57,52,95,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,5.7,973,23.8,76.3,33,41,114,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,6.6,703,29.5,59.2,104,52,48,Maize
+Luweero,First rains (Mar-May),Sandy,5.6,1305,26.9,93.9,51,28,87,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,6.2,737,23.4,69.6,125,65,40,Maize
+Wakiso,First rains (Mar-May),Loamy,6.0,812,19.6,83.5,53,42,110,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.2,506,30.4,78.8,31,59,103,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,5.8,788,29.5,56.3,101,56,64,Maize
+Mukono,Second rains (Sep-Nov),Loamy,6.5,887,21.3,65.0,80,55,81,Maize
+Mukono,First rains (Mar-May),Loamy,6.2,796,27.8,75.7,101,50,47,Maize
+Luweero,First rains (Mar-May),Sandy,6.0,453,32.2,61.0,20,38,99,Groundnuts
+Mukono,First rains (Mar-May),Sandy,5.2,1191,27.7,79.3,50,18,93,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,5.4,1235,30.9,72.3,33,37,115,Cassava
+Mukono,First rains (Mar-May),Sandy,5.6,655,25.0,47.7,47,46,85,Groundnuts
+Mukono,First rains (Mar-May),Sandy,5.7,1204,31.9,88.5,59,39,107,Cassava
+Mukono,First rains (Mar-May),Clay loam,6.4,917,23.2,57.1,106,64,59,Beans
+Mukono,First rains (Mar-May),Sandy loam,5.4,555,27.2,76.4,54,29,118,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,6.9,916,25.3,66.4,125,55,51,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,6.0,539,32.8,90.3,27,30,74,Cassava
+Luweero,First rains (Mar-May),Sandy,5.9,486,30.5,58.9,30,52,81,Groundnuts
+Mukono,Second rains (Sep-Nov),Clay loam,7.3,501,21.8,67.7,47,65,61,Beans
+Luweero,Second rains (Sep-Nov),Clay loam,6.3,644,15.8,75.7,49,66,73,Beans
+Luweero,First rains (Mar-May),Loamy,6.7,599,22.3,73.3,43,73,81,Beans
+Wakiso,First rains (Mar-May),Sandy loam,5.5,744,27.3,93.3,28,31,114,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,6.5,626,15.8,72.8,45,46,87,Beans
+Wakiso,First rains (Mar-May),Sandy loam,6.0,943,23.6,63.1,57,35,99,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,6.3,603,20.9,60.5,41,75,73,Beans
+Mukono,First rains (Mar-May),Loamy,7.2,559,20.9,72.8,26,75,65,Beans
+Luweero,First rains (Mar-May),Loamy,6.8,682,29.8,74.0,132,55,76,Maize
+Luweero,First rains (Mar-May),Clay loam,7.3,566,18.8,63.0,45,70,54,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,5.5,521,30.4,63.9,22,34,88,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,6.2,1306,27.7,60.0,31,33,92,Groundnuts
+Wakiso,First rains (Mar-May),Sandy loam,6.0,786,20.1,70.6,75,42,120,Sweet potatoes
+Wakiso,First rains (Mar-May),Clay loam,6.4,555,18.7,64.3,58,52,58,Beans
+Luweero,First rains (Mar-May),Loamy,5.2,788,22.1,69.3,53,46,119,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.0,827,24.6,66.9,137,34,45,Maize
+Luweero,First rains (Mar-May),Sandy loam,6.2,466,31.8,45.6,20,46,97,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,5.5,556,32.6,63.1,26,31,99,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,5.4,491,22.2,78.7,31,35,85,Cassava
+Mukono,First rains (Mar-May),Loamy,5.2,792,23.5,63.7,63,26,97,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.1,535,32.7,57.4,31,54,114,Maize
+Luweero,Second rains (Sep-Nov),Loamy,6.4,504,16.7,58.2,51,79,69,Beans
+Mukono,First rains (Mar-May),Clay loam,6.8,997,25.8,71.5,90,40,56,Maize
+Luweero,Second rains (Sep-Nov),Sandy,5.8,993,32.3,84.1,68,25,88,Cassava
+Luweero,Second rains (Sep-Nov),Clay loam,6.4,604,15.0,70.5,40,78,91,Beans
+Luweero,Second rains (Sep-Nov),Sandy,5.8,735,29.1,45.7,45,49,114,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,6.1,602,30.5,62.6,47,49,88,Groundnuts
+Wakiso,Second rains (Sep-Nov),Loamy,6.2,568,27.7,55.0,27,40,75,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,5.8,769,22.5,68.7,109,52,80,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,7.2,820,25.3,65.5,106,65,43,Maize
+Wakiso,First rains (Mar-May),Sandy,5.9,452,32.6,66.7,43,27,84,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy,6.0,1134,28.4,79.9,58,13,103,Cassava
+Luweero,Second rains (Sep-Nov),Sandy,6.4,438,19.5,65.3,54,51,58,Groundnuts
+Luweero,First rains (Mar-May),Clay loam,6.2,526,18.4,55.3,59,68,96,Beans
+Luweero,Second rains (Sep-Nov),Loamy,7.2,664,25.0,68.7,136,49,46,Maize
+Luweero,First rains (Mar-May),Clay loam,6.9,670,24.3,68.5,133,42,82,Maize
+Wakiso,Second rains (Sep-Nov),Sandy,6.0,501,25.1,59.7,21,38,117,Groundnuts
+Luweero,First rains (Mar-May),Clay loam,7.0,863,25.0,78.4,104,60,79,Maize
+Mukono,First rains (Mar-May),Clay loam,6.7,921,18.4,65.1,54,75,108,Beans
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.6,812,25.8,69.6,67,38,110,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Clay loam,6.6,541,15.8,60.6,34,75,85,Beans
+Mukono,First rains (Mar-May),Sandy loam,6.4,1005,25.4,68.1,57,37,120,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy,5.9,609,22.4,84.1,62,16,100,Cassava
+Wakiso,Second rains (Sep-Nov),Clay loam,6.9,429,21.3,62.0,27,71,85,Beans
+Mukono,First rains (Mar-May),Sandy loam,6.2,430,20.3,65.4,36,29,71,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy,5.9,624,28.2,69.4,21,38,96,Groundnuts
+Mukono,First rains (Mar-May),Loamy,6.8,480,17.3,69.3,65,51,63,Beans
+Luweero,Second rains (Sep-Nov),Loamy,6.5,560,19.4,58.1,43,47,70,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,6.0,804,20.6,65.9,42,50,115,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,7.3,599,22.0,72.5,23,63,84,Beans
+Mukono,Second rains (Sep-Nov),Clay loam,7.2,540,19.5,79.6,40,53,88,Beans
+Wakiso,First rains (Mar-May),Clay loam,7.0,781,21.9,75.3,116,48,62,Maize
+Wakiso,First rains (Mar-May),Clay loam,7.2,1218,32.5,75.1,44,45,99,Maize
+Mukono,Second rains (Sep-Nov),Loamy,6.2,451,21.4,57.6,24,67,51,Beans
+Wakiso,Second rains (Sep-Nov),Clay loam,6.0,728,28.1,76.2,131,57,85,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,5.4,917,19.5,69.2,74,34,119,Sweet potatoes
+Mukono,First rains (Mar-May),Loamy,6.5,785,25.0,69.8,47,47,119,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy,5.3,1115,25.3,77.7,55,25,96,Cassava
+Mukono,First rains (Mar-May),Sandy loam,5.5,1076,26.8,70.4,51,36,116,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Clay loam,6.4,800,21.3,68.4,118,43,85,Maize
+Wakiso,First rains (Mar-May),Loamy,6.7,968,28.7,68.1,67,37,98,Maize
+Wakiso,First rains (Mar-May),Sandy,6.2,749,26.7,49.6,54,30,89,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,7.0,980,22.1,74.9,139,40,65,Maize
+Luweero,Second rains (Sep-Nov),Loamy,7.0,471,32.8,72.1,26,61,79,Beans
+Wakiso,First rains (Mar-May),Sandy loam,6.4,410,21.6,79.7,31,33,86,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.6,551,28.1,81.1,49,40,111,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,4.9,686,22.8,73.5,122,25,47,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,6.7,768,22.6,72.9,96,57,83,Beans
+Wakiso,First rains (Mar-May),Sandy,6.0,1141,32.3,68.6,66,26,81,Cassava
+Luweero,Second rains (Sep-Nov),Clay loam,6.7,817,27.9,77.6,139,48,73,Maize
+Luweero,First rains (Mar-May),Loamy,6.0,771,23.2,66.6,85,29,83,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,6.4,879,23.8,79.9,84,78,82,Beans
+Luweero,Second rains (Sep-Nov),Sandy,6.0,1385,32.8,48.2,63,21,95,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy,5.6,667,30.7,61.7,47,27,94,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy,5.9,577,18.3,48.5,65,20,67,Groundnuts
+Mukono,First rains (Mar-May),Loamy,6.4,675,28.2,77.3,87,30,65,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,5.6,650,26.8,45.4,22,25,120,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,6.7,585,19.3,66.9,52,34,72,Maize
+Mukono,First rains (Mar-May),Loamy,5.8,925,24.0,77.0,108,65,57,Maize
+Wakiso,Second rains (Sep-Nov),Clay loam,6.7,766,23.2,77.8,109,64,82,Maize
+Luweero,Second rains (Sep-Nov),Loamy,6.2,455,20.0,68.8,65,56,51,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,5.9,816,21.5,73.6,65,38,116,Maize
+Wakiso,First rains (Mar-May),Sandy loam,6.0,932,25.7,85.0,75,43,115,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy,5.6,1399,32.9,80.4,44,27,97,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,6.8,695,22.8,70.7,86,56,50,Maize
+Mukono,Second rains (Sep-Nov),Loamy,6.8,679,29.4,58.4,138,64,47,Maize
+Luweero,First rains (Mar-May),Sandy,5.7,876,18.6,47.8,49,35,110,Groundnuts
+Luweero,Second rains (Sep-Nov),Clay loam,6.5,718,24.4,64.9,126,34,55,Maize
+Luweero,Second rains (Sep-Nov),Loamy,6.3,778,23.9,64.5,91,54,50,Maize
+Mukono,First rains (Mar-May),Clay loam,7.0,624,15.9,70.6,63,54,93,Beans
+Mukono,Second rains (Sep-Nov),Sandy,5.9,1372,26.4,78.9,35,13,85,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,6.5,878,22.9,84.1,34,25,97,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,6.0,842,18.4,61.6,55,49,104,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,6.8,409,19.0,61.6,46,61,67,Beans
+Wakiso,Second rains (Sep-Nov),Clay loam,6.2,541,15.5,65.8,34,59,100,Beans
+Luweero,First rains (Mar-May),Sandy loam,6.1,536,30.3,65.5,21,36,105,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,5.4,1179,26.4,78.9,51,21,93,Cassava
+Mukono,Second rains (Sep-Nov),Clay loam,6.1,758,28.0,79.3,110,48,59,Maize
+Luweero,Second rains (Sep-Nov),Sandy,5.4,1100,30.1,93.8,57,23,85,Cassava
+Mukono,First rains (Mar-May),Sandy,5.5,1141,26.2,71.6,41,12,105,Cassava
+Mukono,First rains (Mar-May),Loamy,6.6,523,15.7,61.1,58,60,93,Maize
+Luweero,Second rains (Sep-Nov),Sandy,6.1,597,31.2,68.9,29,42,76,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,5.6,1042,22.6,75.5,60,59,102,Sweet potatoes
+Wakiso,First rains (Mar-May),Clay loam,6.4,424,19.9,56.7,54,53,75,Beans
+Luweero,Second rains (Sep-Nov),Loamy,7.2,592,19.0,74.2,34,56,63,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,5.9,646,26.5,59.9,51,41,108,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,5.8,861,28.9,85.4,86,25,75,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,6.4,798,20.7,63.3,66,61,91,Beans
+Wakiso,Second rains (Sep-Nov),Sandy,6.6,455,21.0,53.6,65,50,58,Groundnuts
+Luweero,First rains (Mar-May),Sandy,6.5,603,28.3,50.0,29,33,117,Groundnuts
+Mukono,First rains (Mar-May),Loamy,6.1,897,21.1,82.9,68,35,100,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,6.4,411,15.2,65.8,54,76,54,Beans
+Luweero,Second rains (Sep-Nov),Loamy,6.7,661,27.9,75.0,85,58,67,Maize
+Mukono,Second rains (Sep-Nov),Loamy,6.8,912,24.1,58.1,97,40,41,Maize
+Mukono,First rains (Mar-May),Sandy,4.9,857,19.8,92.5,47,37,112,Cassava
+Luweero,Second rains (Sep-Nov),Clay loam,6.1,589,19.4,55.5,40,65,66,Maize
+Mukono,Second rains (Sep-Nov),Clay loam,7.0,491,16.3,63.0,47,55,99,Beans
+Luweero,First rains (Mar-May),Clay loam,6.5,468,21.5,74.0,32,55,85,Beans
+Wakiso,First rains (Mar-May),Sandy,6.5,624,27.7,56.6,31,38,80,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,6.1,904,25.5,79.4,31,38,107,Maize
+Luweero,First rains (Mar-May),Loamy,7.0,963,22.3,68.9,99,33,70,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,5.6,830,23.6,82.8,63,41,94,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy loam,6.3,837,20.3,68.2,39,51,113,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,6.4,433,15.9,57.6,43,48,82,Beans
+Luweero,First rains (Mar-May),Loamy,6.5,1034,22.4,74.8,46,60,100,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy,6.6,623,31.3,63.6,46,33,113,Groundnuts
+Luweero,First rains (Mar-May),Clay loam,6.6,498,17.4,58.4,32,49,83,Beans
+Luweero,Second rains (Sep-Nov),Clay loam,6.8,960,29.3,67.6,124,48,52,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,6.5,627,17.5,80.7,56,31,65,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,7.1,680,22.0,78.2,119,64,55,Maize
+Wakiso,First rains (Mar-May),Sandy loam,5.8,1181,31.4,66.7,56,50,119,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.8,593,27.0,50.9,48,20,112,Groundnuts
+Wakiso,First rains (Mar-May),Sandy loam,5.3,1173,28.8,78.0,70,22,114,Cassava
+Luweero,First rains (Mar-May),Sandy loam,6.3,846,20.2,68.0,64,51,91,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.6,694,27.8,67.7,85,32,73,Maize
+Wakiso,First rains (Mar-May),Clay loam,6.9,922,26.8,74.5,125,34,77,Maize
+Mukono,First rains (Mar-May),Sandy,5.6,807,21.6,68.3,65,27,107,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,6.4,863,27.4,76.8,95,44,48,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy,5.2,512,25.9,76.6,54,39,113,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,5.4,1079,32.2,84.7,56,29,91,Cassava
+Mukono,First rains (Mar-May),Sandy,6.2,1334,31.3,66.4,42,47,119,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.7,953,30.0,70.3,110,45,80,Maize
+Mukono,First rains (Mar-May),Sandy,5.4,1358,29.0,92.5,37,10,102,Cassava
+Wakiso,First rains (Mar-May),Clay loam,7.5,588,21.8,75.8,37,71,70,Beans
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.8,547,31.7,51.3,52,54,85,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy,6.3,665,26.4,60.6,48,41,72,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.2,912,25.3,84.1,46,45,91,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy,5.7,695,31.4,66.9,40,28,72,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,6.7,569,20.3,63.0,45,51,67,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,5.8,870,26.6,66.0,118,46,58,Groundnuts
+Luweero,First rains (Mar-May),Sandy,6.3,1038,27.3,57.7,61,37,100,Groundnuts
+Wakiso,First rains (Mar-May),Clay loam,6.4,916,28.0,60.2,102,51,83,Maize
+Wakiso,Second rains (Sep-Nov),Clay loam,6.2,572,20.2,56.7,23,63,92,Beans
+Luweero,First rains (Mar-May),Loamy,5.4,836,19.9,83.6,45,43,100,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy,5.3,1268,25.5,75.8,26,34,92,Cassava
+Wakiso,First rains (Mar-May),Sandy,6.3,650,32.3,55.2,49,55,89,Groundnuts
+Mukono,First rains (Mar-May),Loamy,6.1,960,25.1,73.7,55,49,104,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.4,529,17.5,56.3,59,34,82,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.9,908,23.6,52.9,73,22,104,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,5.0,1373,32.1,75.1,51,39,111,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,6.1,700,29.9,83.2,81,40,42,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.6,471,20.1,63.1,44,30,63,Groundnuts
+Luweero,First rains (Mar-May),Clay loam,7.3,473,22.6,64.9,58,60,90,Beans
+Luweero,First rains (Mar-May),Loamy,6.2,870,24.3,57.2,103,42,45,Maize
+Wakiso,Second rains (Sep-Nov),Clay loam,6.3,944,21.9,66.0,40,49,94,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,6.3,713,24.2,62.2,96,36,44,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.2,518,28.0,65.9,54,41,119,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,6.5,804,20.6,81.8,48,27,105,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.4,912,27.9,75.3,127,54,57,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.6,629,27.9,62.7,41,21,93,Groundnuts
+Luweero,First rains (Mar-May),Sandy,5.9,500,26.3,67.8,38,23,85,Groundnuts
+Luweero,First rains (Mar-May),Loamy,6.8,786,22.9,69.1,90,57,74,Maize
+Luweero,First rains (Mar-May),Sandy loam,6.3,475,25.4,48.3,25,53,79,Groundnuts
+Luweero,First rains (Mar-May),Sandy,6.1,1190,28.2,68.3,69,15,104,Cassava
+Luweero,First rains (Mar-May),Clay loam,6.6,724,29.1,63.6,125,31,65,Maize
+Mukono,First rains (Mar-May),Clay loam,6.0,839,22.4,63.4,71,64,98,Beans
+Luweero,First rains (Mar-May),Sandy loam,5.5,957,22.3,85.1,66,47,119,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,4.9,495,32.8,70.9,53,25,74,Cassava
+Luweero,First rains (Mar-May),Loamy,7.1,915,24.7,62.0,75,63,118,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,5.8,1040,31.1,72.5,55,33,80,Cassava
+Wakiso,First rains (Mar-May),Sandy,6.4,511,27.9,53.9,30,52,99,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,5.4,918,25.8,76.5,60,46,110,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.5,874,24.3,48.7,52,55,104,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,5.6,860,19.3,80.2,49,19,112,Cassava
+Wakiso,Second rains (Sep-Nov),Clay loam,7.2,607,18.8,67.7,44,70,71,Beans
+Wakiso,First rains (Mar-May),Clay loam,6.5,760,27.9,71.5,105,43,80,Maize
+Mukono,Second rains (Sep-Nov),Loamy,6.6,632,16.2,79.9,42,58,84,Beans
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.1,981,25.8,60.5,44,60,119,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,6.2,599,22.1,56.2,65,52,88,Beans
+Luweero,Second rains (Sep-Nov),Loamy,7.4,576,22.9,79.3,32,61,96,Beans
+Mukono,Second rains (Sep-Nov),Loamy,6.4,491,18.1,70.1,32,52,69,Beans
+Mukono,First rains (Mar-May),Loamy,7.0,853,28.0,70.8,88,44,80,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.8,992,29.8,84.7,60,21,114,Cassava
+Wakiso,First rains (Mar-May),Loamy,6.0,656,23.6,61.7,91,31,58,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.3,1364,27.1,69.1,62,31,86,Cassava
+Luweero,First rains (Mar-May),Loamy,6.5,1001,24.4,71.0,63,45,115,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,6.0,464,25.2,78.0,23,30,117,Maize
+Luweero,Second rains (Sep-Nov),Sandy,5.4,1041,25.2,94.4,63,18,108,Cassava
+Luweero,First rains (Mar-May),Sandy,5.1,770,25.3,77.6,113,28,45,Cassava
+Luweero,First rains (Mar-May),Sandy,5.6,512,30.3,51.4,39,41,115,Groundnuts
+Wakiso,First rains (Mar-May),Sandy loam,5.8,1276,30.6,65.8,33,33,90,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,5.9,998,25.9,70.5,67,44,85,Maize
+Wakiso,First rains (Mar-May),Loamy,5.8,802,24.7,69.7,58,34,118,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,6.4,849,21.0,69.1,34,54,110,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy,6.1,650,31.0,47.0,32,52,71,Groundnuts
+Luweero,First rains (Mar-May),Clay loam,6.2,511,19.3,61.7,64,67,89,Beans
+Wakiso,First rains (Mar-May),Sandy loam,5.6,770,25.1,65.0,65,47,117,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.2,824,24.6,65.3,53,37,111,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,6.5,681,25.5,59.0,91,60,43,Beans
+Wakiso,First rains (Mar-May),Clay loam,6.4,417,20.5,55.0,41,69,67,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,5.7,541,32.7,56.2,32,21,116,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,6.6,534,18.7,79.1,20,52,86,Beans
+Wakiso,First rains (Mar-May),Sandy,5.6,592,26.0,46.6,43,32,70,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,4.8,985,27.7,92.5,46,22,83,Cassava
+Mukono,First rains (Mar-May),Sandy loam,6.1,473,19.1,70.0,57,52,86,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy,5.7,793,25.0,47.7,116,52,63,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,7.0,768,25.8,61.2,100,38,53,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,6.5,701,31.8,48.8,24,46,75,Groundnuts
+Wakiso,First rains (Mar-May),Sandy loam,5.3,1284,29.5,82.8,46,24,104,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,6.0,474,31.2,67.1,52,30,91,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,7.1,762,26.5,66.6,87,64,58,Maize
+Luweero,First rains (Mar-May),Sandy loam,6.2,698,26.5,53.5,45,21,101,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy loam,6.3,487,27.0,62.9,33,50,101,Groundnuts
+Mukono,First rains (Mar-May),Loamy,7.2,547,15.9,57.0,54,72,63,Beans
+Mukono,Second rains (Sep-Nov),Loamy,7.0,699,25.7,59.2,139,38,77,Maize
+Luweero,Second rains (Sep-Nov),Sandy,5.9,679,30.7,51.2,36,25,90,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,4.9,1095,32.2,88.1,27,33,84,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,6.1,592,28.1,46.5,51,26,115,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy loam,5.9,764,25.6,52.3,138,55,85,Groundnuts
+Wakiso,Second rains (Sep-Nov),Loamy,6.3,582,19.4,78.4,36,58,81,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,6.4,881,25.2,86.1,44,37,97,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.1,1194,31.0,93.2,42,14,81,Cassava
+Wakiso,First rains (Mar-May),Sandy loam,6.4,541,28.1,61.6,36,53,76,Groundnuts
+Wakiso,First rains (Mar-May),Sandy loam,6.3,728,32.2,69.8,43,24,75,Groundnuts
+Luweero,First rains (Mar-May),Loamy,5.5,493,25.3,67.7,33,45,97,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,6.0,816,23.0,71.7,137,45,47,Maize
+Wakiso,Second rains (Sep-Nov),Sandy,5.1,1105,28.1,81.6,34,17,92,Cassava
+Wakiso,First rains (Mar-May),Sandy loam,5.7,902,21.8,72.9,65,34,111,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,6.9,932,23.8,78.2,106,47,44,Maize
+Wakiso,First rains (Mar-May),Loamy,5.5,991,19.7,87.2,61,50,102,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,6.3,863,25.7,63.5,38,33,115,Sweet potatoes
+Wakiso,First rains (Mar-May),Clay loam,6.4,449,16.8,71.4,26,59,66,Beans
+Mukono,Second rains (Sep-Nov),Sandy,5.5,1184,29.6,91.6,35,29,92,Cassava
+Mukono,First rains (Mar-May),Sandy,5.6,425,17.2,85.0,28,35,70,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.7,535,27.0,47.6,46,38,90,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,5.5,1011,21.7,80.5,43,53,119,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,6.2,448,18.0,78.6,37,63,100,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,6.1,1001,30.0,68.1,31,30,85,Cassava
+Luweero,First rains (Mar-May),Clay loam,6.8,899,23.1,78.8,43,56,98,Beans
+Luweero,First rains (Mar-May),Clay loam,6.2,847,27.1,56.7,102,30,40,Maize
+Wakiso,First rains (Mar-May),Clay loam,6.5,408,17.2,71.5,27,69,57,Beans
+Luweero,Second rains (Sep-Nov),Loamy,6.7,777,25.2,55.7,60,38,97,Maize
+Wakiso,First rains (Mar-May),Loamy,6.4,840,21.9,60.1,58,57,116,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,5.6,738,24.9,58.2,30,39,83,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,5.9,666,27.4,54.6,40,42,84,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,5.3,1047,27.6,84.9,30,30,87,Cassava
+Wakiso,First rains (Mar-May),Loamy,6.5,633,20.0,66.9,39,67,90,Beans
+Luweero,First rains (Mar-May),Sandy,6.1,1087,27.9,83.7,61,39,96,Cassava
+Luweero,Second rains (Sep-Nov),Sandy,6.2,553,27.6,46.0,22,53,71,Groundnuts
+Mukono,Second rains (Sep-Nov),Clay loam,6.4,522,15.3,75.1,45,48,55,Beans
+Mukono,First rains (Mar-May),Clay loam,6.3,530,17.2,76.5,40,56,70,Beans
+Mukono,First rains (Mar-May),Clay loam,6.3,883,24.2,77.2,136,74,64,Beans
+Wakiso,First rains (Mar-May),Clay loam,6.8,919,22.0,77.9,139,38,50,Maize
+Wakiso,Second rains (Sep-Nov),Sandy,6.2,796,19.6,67.0,32,25,115,Groundnuts
+Luweero,Second rains (Sep-Nov),Clay loam,5.9,608,15.4,78.1,51,33,92,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,5.7,1169,26.1,92.1,30,26,100,Cassava
+Mukono,First rains (Mar-May),Sandy,6.1,601,19.3,66.4,54,27,90,Groundnuts
+Wakiso,First rains (Mar-May),Sandy loam,6.2,967,22.0,71.7,71,29,120,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,6.2,421,17.5,55.3,53,80,72,Beans
+Luweero,First rains (Mar-May),Sandy,5.2,958,26.3,65.6,61,15,118,Cassava
+Luweero,First rains (Mar-May),Loamy,6.6,471,16.0,67.8,23,50,97,Beans
+Luweero,Second rains (Sep-Nov),Sandy,6.3,744,27.8,54.8,48,35,109,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy,5.3,1191,25.1,73.5,48,40,88,Cassava
+Mukono,First rains (Mar-May),Loamy,6.9,749,24.0,76.1,108,56,63,Maize
+Luweero,First rains (Mar-May),Sandy,5.0,1086,26.4,85.3,44,10,90,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy,6.0,661,31.8,61.5,30,35,108,Groundnuts
+Mukono,Second rains (Sep-Nov),Clay loam,6.1,510,19.6,60.9,20,58,61,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,6.5,998,21.4,65.0,130,32,54,Maize
+Luweero,First rains (Mar-May),Sandy,5.7,1387,28.6,84.4,50,29,103,Cassava
+Luweero,First rains (Mar-May),Sandy loam,6.3,598,28.9,59.9,29,54,89,Groundnuts
+Mukono,First rains (Mar-May),Sandy,6.4,574,32.4,52.3,49,34,70,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,5.9,488,32.8,61.9,28,50,106,Groundnuts
+Luweero,First rains (Mar-May),Loamy,6.4,511,17.6,61.8,32,70,83,Beans
+Wakiso,First rains (Mar-May),Sandy loam,5.4,828,25.9,65.7,69,53,93,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,7.1,621,28.3,61.7,54,41,97,Maize
+Luweero,First rains (Mar-May),Loamy,6.4,804,22.1,57.3,99,54,46,Maize
+Luweero,First rains (Mar-May),Sandy,6.2,1197,27.4,81.0,54,18,82,Cassava
+Luweero,First rains (Mar-May),Sandy,5.5,403,21.2,92.0,57,36,76,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,6.3,882,18.7,89.8,50,34,116,Sweet potatoes
+Mukono,First rains (Mar-May),Loamy,6.0,803,23.7,64.2,96,62,50,Maize
+Luweero,First rains (Mar-May),Sandy,5.5,1333,32.3,91.2,57,17,82,Cassava
+Mukono,Second rains (Sep-Nov),Sandy,6.2,1140,29.3,71.8,42,23,112,Cassava
+Luweero,First rains (Mar-May),Loamy,5.8,834,20.2,81.4,49,32,109,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,6.2,530,29.9,86.2,31,46,113,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,6.4,525,29.7,48.8,48,33,114,Groundnuts
+Wakiso,First rains (Mar-May),Clay loam,6.0,977,22.7,57.7,124,51,62,Maize
+Luweero,Second rains (Sep-Nov),Clay loam,7.0,597,20.0,68.4,53,45,80,Beans
+Wakiso,Second rains (Sep-Nov),Clay loam,7.2,510,21.0,58.4,37,69,97,Beans
+Wakiso,First rains (Mar-May),Loamy,6.3,894,25.9,86.2,56,43,91,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,5.2,875,18.0,77.0,38,50,98,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,5.3,921,25.4,71.9,42,59,95,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.1,512,16.6,72.5,30,57,53,Beans
+Luweero,First rains (Mar-May),Sandy,4.8,1306,28.9,69.5,46,21,101,Cassava
+Luweero,Second rains (Sep-Nov),Clay loam,6.0,983,21.2,65.5,105,57,73,Beans
+Luweero,First rains (Mar-May),Clay loam,6.4,871,29.3,78.3,104,56,58,Maize
+Mukono,First rains (Mar-May),Sandy,5.8,1394,28.9,76.1,39,28,117,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,6.6,657,29.6,67.1,101,46,76,Maize
+Luweero,First rains (Mar-May),Sandy,4.9,930,25.4,86.8,112,19,74,Cassava
+Mukono,First rains (Mar-May),Loamy,7.4,482,28.1,64.5,51,62,94,Beans
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.2,721,32.4,59.9,31,35,103,Groundnuts
+Luweero,First rains (Mar-May),Loamy,5.3,962,24.7,63.2,59,53,93,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy,6.1,554,26.2,87.3,34,39,118,Cassava
+Mukono,First rains (Mar-May),Sandy loam,5.4,833,18.3,65.1,55,40,120,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,5.9,1109,28.9,71.7,33,33,108,Cassava
+Wakiso,First rains (Mar-May),Loamy,5.6,1012,23.9,73.0,60,52,101,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.4,763,25.7,65.8,97,51,69,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,5.8,647,24.2,69.8,51,33,83,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,6.1,725,21.9,55.0,119,45,56,Maize
+Wakiso,First rains (Mar-May),Clay loam,6.8,789,19.0,78.2,33,44,120,Maize
+Luweero,Second rains (Sep-Nov),Clay loam,6.8,577,19.0,77.6,48,76,59,Beans
+Mukono,First rains (Mar-May),Sandy loam,6.4,459,17.6,66.7,38,44,69,Sweet potatoes
+Wakiso,First rains (Mar-May),Clay loam,7.0,976,22.8,68.2,120,59,50,Maize
+Luweero,Second rains (Sep-Nov),Clay loam,6.4,784,26.8,61.7,83,35,59,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.9,469,28.8,61.0,33,25,97,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,4.8,958,31.2,69.9,65,28,96,Cassava
+Luweero,First rains (Mar-May),Clay loam,7.3,592,20.0,68.5,45,46,77,Beans
+Luweero,Second rains (Sep-Nov),Loamy,5.8,766,21.2,87.0,59,50,114,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,5.3,822,18.6,74.1,66,34,109,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,6.0,687,29.3,45.2,52,40,82,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.3,788,22.9,83.2,63,36,101,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,6.1,527,25.5,49.3,47,30,93,Groundnuts
+Luweero,First rains (Mar-May),Loamy,5.7,766,24.9,60.5,56,43,117,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,6.3,782,23.1,86.7,40,34,120,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,6.2,974,25.3,82.1,49,22,88,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,5.4,901,20.5,86.6,71,59,95,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,5.8,906,18.6,73.9,65,48,92,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,6.4,1016,26.4,63.8,34,25,80,Groundnuts
+Luweero,Second rains (Sep-Nov),Clay loam,6.6,884,21.5,78.6,136,60,58,Maize
+Wakiso,First rains (Mar-May),Sandy,6.0,1040,30.7,87.9,34,16,92,Cassava
+Luweero,First rains (Mar-May),Sandy,5.1,1155,31.8,89.0,48,19,86,Cassava
+Luweero,First rains (Mar-May),Sandy,6.2,716,29.3,65.6,36,39,81,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.3,916,18.1,65.7,47,48,118,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy,5.6,519,30.4,48.9,44,41,91,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.6,728,31.5,84.4,25,32,106,Cassava
+Mukono,Second rains (Sep-Nov),Clay loam,6.2,490,15.4,63.9,35,39,97,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.3,968,24.3,62.2,45,50,118,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,6.6,518,17.0,55.8,21,48,85,Beans
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.1,484,26.7,75.8,27,31,75,Cassava
+Luweero,First rains (Mar-May),Loamy,6.2,904,22.0,85.1,67,52,103,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.4,992,32.1,64.9,48,35,107,Maize
+Luweero,Second rains (Sep-Nov),Loamy,7.1,561,18.2,55.1,20,61,98,Beans
+Mukono,First rains (Mar-May),Loamy,6.0,768,22.4,77.5,41,25,99,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.7,992,31.3,76.1,67,13,90,Cassava
+Wakiso,First rains (Mar-May),Loamy,6.1,693,25.5,73.6,113,52,43,Maize
+Luweero,Second rains (Sep-Nov),Loamy,6.8,453,15.8,60.2,28,33,71,Maize
+Mukono,First rains (Mar-May),Loamy,6.3,559,20.0,65.5,21,48,56,Beans
+Wakiso,First rains (Mar-May),Loamy,5.3,788,19.7,77.4,41,28,103,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,6.6,568,31.1,77.8,48,38,109,Maize
+Wakiso,First rains (Mar-May),Sandy loam,6.2,930,22.6,61.5,63,32,91,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,5.7,1076,30.2,67.8,26,32,81,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,6.4,725,24.7,76.3,82,38,77,Maize
+Luweero,First rains (Mar-May),Sandy,5.0,982,28.1,66.6,48,22,85,Cassava
+Luweero,First rains (Mar-May),Loamy,5.7,838,19.5,76.7,58,58,99,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,5.6,808,23.4,75.3,67,11,116,Cassava
+Mukono,First rains (Mar-May),Clay loam,7.1,442,18.4,67.2,22,48,59,Beans
+Mukono,First rains (Mar-May),Loamy,7.1,743,25.5,57.3,83,49,59,Maize
+Wakiso,Second rains (Sep-Nov),Sandy,6.1,506,27.3,51.7,24,49,110,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,5.9,542,30.3,85.0,51,53,100,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy,6.1,584,29.1,65.0,25,20,117,Groundnuts
+Mukono,First rains (Mar-May),Loamy,5.2,773,22.2,66.9,34,55,114,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy loam,5.8,553,28.1,57.6,41,55,101,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,7.3,1262,25.3,55.7,27,62,102,Beans
+Wakiso,First rains (Mar-May),Loamy,6.5,648,24.1,81.2,42,51,82,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Loamy,6.5,836,23.8,74.3,136,32,75,Maize
+Mukono,Second rains (Sep-Nov),Clay loam,6.0,961,25.2,66.9,131,63,61,Maize
+Wakiso,Second rains (Sep-Nov),Clay loam,6.9,639,19.1,73.3,49,70,76,Beans
+Mukono,Second rains (Sep-Nov),Sandy,6.5,982,25.6,56.3,64,28,85,Groundnuts
+Wakiso,Second rains (Sep-Nov),Loamy,5.7,762,22.5,89.8,37,46,103,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,5.6,761,18.7,61.6,48,38,90,Sweet potatoes
+Luweero,First rains (Mar-May),Clay loam,6.8,821,24.6,79.3,50,61,117,Beans
+Mukono,First rains (Mar-May),Sandy loam,5.7,539,26.0,85.5,51,38,71,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,6.8,449,15.6,60.1,61,46,83,Beans
+Mukono,First rains (Mar-May),Sandy loam,6.4,863,20.1,89.9,69,44,94,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy,5.6,902,18.7,89.5,34,18,102,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,7.0,991,28.9,59.8,117,37,61,Maize
+Wakiso,Second rains (Sep-Nov),Clay loam,6.7,533,17.6,57.6,49,68,74,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,6.1,1064,27.2,84.0,41,19,80,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,5.2,902,28.6,75.4,88,49,64,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy loam,5.6,492,32.1,67.1,35,54,82,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,7.4,640,20.4,75.4,49,61,90,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,7.1,704,22.8,62.3,100,49,48,Maize
+Wakiso,Second rains (Sep-Nov),Sandy,4.9,782,26.5,84.7,118,15,78,Cassava
+Luweero,First rains (Mar-May),Sandy loam,5.8,850,21.7,73.5,55,30,93,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy loam,6.2,657,26.1,63.5,42,28,114,Groundnuts
+Mukono,Second rains (Sep-Nov),Clay loam,6.9,682,24.6,73.4,112,51,51,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.8,735,27.7,64.1,33,37,89,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,5.4,1353,32.4,94.2,52,33,110,Cassava
+Luweero,First rains (Mar-May),Clay loam,7.2,742,24.9,65.8,96,55,51,Maize
+Luweero,Second rains (Sep-Nov),Sandy,5.6,570,26.3,53.1,32,30,78,Groundnuts
+Luweero,Second rains (Sep-Nov),Clay loam,6.9,944,28.8,55.9,117,33,65,Maize
+Mukono,Second rains (Sep-Nov),Loamy,5.9,587,15.6,69.8,65,42,88,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.3,1317,25.4,80.2,49,30,117,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.1,574,15.6,66.9,21,75,67,Beans
+Luweero,First rains (Mar-May),Loamy,5.8,997,23.5,56.6,118,44,61,Maize
+Luweero,First rains (Mar-May),Sandy loam,6.3,969,25.8,73.5,133,31,57,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,6.9,722,31.2,61.7,41,39,76,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,6.2,616,31.0,49.8,24,40,118,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,6.7,690,29.0,67.2,138,40,46,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.0,999,25.9,69.7,50,32,117,Sweet potatoes
+Mukono,First rains (Mar-May),Loamy,5.2,816,18.4,86.9,64,49,90,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy,5.0,1159,28.4,79.7,40,24,118,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,7.0,980,24.8,77.5,87,64,44,Beans
+Mukono,First rains (Mar-May),Sandy loam,6.1,712,26.8,74.0,113,55,73,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.3,717,29.4,69.2,45,33,76,Groundnuts
+Luweero,First rains (Mar-May),Clay loam,7.0,765,27.2,76.4,95,61,43,Maize
+Wakiso,First rains (Mar-May),Sandy,6.0,562,24.3,52.3,22,24,95,Groundnuts
+Luweero,Second rains (Sep-Nov),Loamy,7.1,943,24.6,66.1,50,38,92,Maize
+Luweero,Second rains (Sep-Nov),Loamy,5.9,698,23.7,68.8,138,45,44,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.9,1010,21.0,49.3,64,41,116,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy loam,5.3,871,22.9,77.7,63,32,95,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy loam,5.4,991,28.5,80.2,58,34,98,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,5.8,802,22.9,68.9,50,29,105,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,5.7,765,19.4,78.5,68,52,105,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,5.4,992,23.2,70.2,64,26,117,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,6.5,601,15.7,56.1,56,62,100,Beans
+Wakiso,First rains (Mar-May),Sandy,5.5,963,27.0,76.2,33,28,99,Cassava
+Luweero,Second rains (Sep-Nov),Sandy loam,5.3,959,24.4,81.5,58,48,115,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,6.0,573,26.8,53.1,36,33,105,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.5,806,23.8,67.5,67,58,107,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,6.2,772,18.5,70.8,51,43,117,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,6.1,907,22.9,73.0,32,52,104,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,6.1,448,15.0,66.1,58,76,67,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,6.4,564,30.8,59.4,49,53,106,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,6.4,712,26.2,58.2,46,31,81,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,6.2,877,22.9,60.1,35,54,109,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy,5.7,1322,29.1,75.9,68,40,86,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy,5.5,634,31.4,56.3,50,25,111,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy loam,6.5,549,31.5,67.4,31,47,94,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.8,1022,22.6,74.9,37,49,111,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.6,855,20.7,74.6,32,27,114,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,5.7,1043,18.9,83.9,35,25,98,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,5.7,896,23.6,77.1,31,43,103,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,5.8,984,19.9,66.0,54,49,104,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,6.5,570,29.5,69.8,44,40,99,Groundnuts
+Luweero,First rains (Mar-May),Sandy,5.6,696,28.3,46.6,34,29,72,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,5.1,1043,32.4,83.2,67,37,80,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,6.8,581,20.5,60.9,53,80,78,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,6.2,549,19.4,52.3,45,21,99,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,7.0,500,18.8,68.1,60,72,74,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,5.2,1396,32.3,79.6,62,32,88,Cassava
+Wakiso,First rains (Mar-May),Sandy loam,6.5,823,22.6,78.3,56,58,107,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Sandy loam,5.9,1265,26.8,75.8,59,18,118,Cassava
+Wakiso,Second rains (Sep-Nov),Clay loam,7.0,527,18.4,75.4,45,73,51,Beans
+Mukono,Second rains (Sep-Nov),Sandy loam,4.9,690,26.7,82.1,119,21,71,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,6.5,509,16.4,73.9,50,57,58,Beans
+Luweero,Second rains (Sep-Nov),Sandy,6.0,1309,25.0,79.6,36,18,106,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy,5.8,1106,30.8,46.7,27,24,82,Groundnuts
+Mukono,First rains (Mar-May),Sandy loam,5.7,790,19.0,72.2,32,56,99,Sweet potatoes
+Luweero,First rains (Mar-May),Clay loam,6.1,446,16.5,70.2,24,74,59,Beans
+Luweero,Second rains (Sep-Nov),Loamy,6.9,949,23.3,78.0,89,50,60,Maize
+Wakiso,First rains (Mar-May),Sandy,5.4,1253,27.2,65.1,56,13,94,Cassava
+Wakiso,Second rains (Sep-Nov),Clay loam,7.3,744,30.0,74.2,48,47,95,Beans
+Mukono,Second rains (Sep-Nov),Loamy,6.4,809,19.5,86.7,50,31,117,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,6.0,585,24.1,64.5,27,49,120,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,6.6,768,25.3,47.5,92,38,52,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,6.4,630,28.8,57.8,30,50,88,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy,5.3,573,31.8,65.7,24,23,101,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,6.8,937,27.7,62.2,112,45,45,Maize
+Mukono,First rains (Mar-May),Clay loam,7.0,497,19.4,57.4,45,50,79,Beans
+Luweero,Second rains (Sep-Nov),Sandy,6.3,664,26.4,58.9,34,50,88,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,6.6,602,21.7,64.9,60,27,97,Groundnuts
+Luweero,First rains (Mar-May),Loamy,7.4,1078,27.8,63.1,31,68,116,Beans
+Luweero,Second rains (Sep-Nov),Sandy,5.9,472,27.8,61.7,23,50,95,Groundnuts
+Mukono,First rains (Mar-May),Loamy,6.1,927,23.2,78.3,35,26,90,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,5.2,1041,19.1,67.0,50,60,113,Sweet potatoes
+Wakiso,First rains (Mar-May),Sandy,5.0,625,18.9,76.2,37,27,95,Cassava
+Mukono,Second rains (Sep-Nov),Sandy,5.6,594,28.0,48.4,21,20,88,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy,5.7,543,25.4,52.7,52,27,86,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,4.8,1009,29.7,86.0,68,28,90,Cassava
+Wakiso,First rains (Mar-May),Sandy,5.5,491,31.2,56.6,49,29,114,Groundnuts
+Wakiso,First rains (Mar-May),Sandy loam,6.2,494,32.4,54.1,31,42,75,Groundnuts
+Mukono,Second rains (Sep-Nov),Clay loam,7.0,857,22.1,58.6,99,54,71,Maize
+Wakiso,First rains (Mar-May),Sandy,6.5,605,26.3,66.1,54,21,72,Groundnuts
+Mukono,First rains (Mar-May),Loamy,6.1,976,29.4,68.7,116,73,68,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,6.9,418,16.4,57.5,44,71,89,Beans
+Mukono,First rains (Mar-May),Sandy,5.8,489,31.1,86.5,33,10,105,Cassava
+Luweero,First rains (Mar-May),Sandy,5.5,1236,29.2,66.3,45,21,115,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,6.1,1361,27.3,68.6,27,23,83,Cassava
+Luweero,First rains (Mar-May),Sandy,6.3,711,32.2,67.0,25,32,93,Groundnuts
+Luweero,First rains (Mar-May),Loamy,7.0,560,20.5,79.6,42,35,71,Maize
+Luweero,First rains (Mar-May),Loamy,6.6,793,23.0,75.4,95,40,79,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,5.6,1284,30.3,83.3,41,30,90,Cassava
+Wakiso,Second rains (Sep-Nov),Clay loam,6.2,907,22.8,72.4,110,60,82,Maize
+Mukono,Second rains (Sep-Nov),Sandy,5.5,1020,32.8,86.8,66,18,107,Cassava
+Mukono,First rains (Mar-May),Clay loam,7.2,967,28.2,61.7,82,41,69,Maize
+Wakiso,First rains (Mar-May),Clay loam,6.9,466,16.8,57.8,31,68,65,Beans
+Wakiso,First rains (Mar-May),Loamy,5.9,951,28.5,57.2,124,40,41,Maize
+Luweero,Second rains (Sep-Nov),Loamy,7.2,528,17.0,67.6,60,71,55,Beans
+Mukono,Second rains (Sep-Nov),Loamy,7.1,952,22.3,62.2,97,52,67,Beans
+Wakiso,Second rains (Sep-Nov),Clay loam,6.8,900,23.5,71.6,112,58,72,Beans
+Luweero,First rains (Mar-May),Sandy loam,5.2,600,20.3,81.0,23,14,80,Cassava
+Mukono,Second rains (Sep-Nov),Sandy,5.6,1125,25.7,84.4,37,32,118,Cassava
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.6,1097,32.0,67.9,41,25,100,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy,4.9,1263,32.7,82.2,65,36,88,Cassava
+Wakiso,First rains (Mar-May),Sandy loam,6.1,625,19.4,80.3,40,55,53,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,7.1,593,15.5,59.3,42,58,91,Beans
+Mukono,Second rains (Sep-Nov),Clay loam,6.3,737,33.0,74.3,24,45,85,Maize
+Mukono,Second rains (Sep-Nov),Loamy,6.4,869,26.3,71.2,123,52,43,Maize
+Wakiso,First rains (Mar-May),Sandy loam,5.6,532,16.6,85.7,53,40,69,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,5.0,1104,26.7,70.6,55,25,81,Cassava
+Mukono,Second rains (Sep-Nov),Clay loam,6.7,795,19.3,70.3,38,55,98,Beans
+Wakiso,Second rains (Sep-Nov),Loamy,6.3,513,19.4,78.0,37,76,58,Beans
+Wakiso,First rains (Mar-May),Clay loam,6.0,775,25.3,58.7,103,39,51,Maize
+Wakiso,First rains (Mar-May),Sandy,5.5,674,27.4,60.0,50,52,82,Groundnuts
+Wakiso,Second rains (Sep-Nov),Clay loam,6.0,724,21.8,58.0,100,43,43,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.8,706,29.2,57.4,45,52,101,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.4,1305,31.6,69.1,65,17,88,Cassava
+Mukono,Second rains (Sep-Nov),Sandy,6.4,667,27.1,64.1,23,32,107,Groundnuts
+Wakiso,First rains (Mar-May),Loamy,6.3,446,19.0,55.8,56,79,61,Beans
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.5,525,24.4,65.5,50,40,103,Groundnuts
+Mukono,Second rains (Sep-Nov),Clay loam,7.0,932,23.2,68.9,125,56,53,Maize
+Luweero,First rains (Mar-May),Sandy,6.0,1372,30.3,93.9,53,38,120,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,5.2,783,20.0,81.8,40,57,114,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Clay loam,6.1,438,17.7,71.8,57,60,94,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,6.0,905,24.7,68.7,41,44,95,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.6,620,19.6,64.8,40,29,74,Groundnuts
+Mukono,First rains (Mar-May),Loamy,6.0,847,27.5,56.5,136,42,67,Maize
+Mukono,First rains (Mar-May),Sandy loam,4.9,614,15.6,80.9,65,20,73,Cassava
+Mukono,Second rains (Sep-Nov),Loamy,6.8,914,21.9,66.7,94,34,49,Maize
+Wakiso,Second rains (Sep-Nov),Clay loam,5.9,888,26.1,55.7,80,42,74,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.8,530,29.0,51.0,31,40,90,Groundnuts
+Mukono,Second rains (Sep-Nov),Clay loam,7.4,492,32.6,69.9,26,68,105,Beans
+Luweero,Second rains (Sep-Nov),Sandy loam,6.6,655,24.9,50.0,38,49,81,Groundnuts
+Mukono,Second rains (Sep-Nov),Sandy loam,5.9,1393,31.0,83.2,42,33,99,Cassava
+Wakiso,First rains (Mar-May),Loamy,6.5,499,20.0,78.1,28,68,100,Beans
+Luweero,Second rains (Sep-Nov),Loamy,5.2,995,25.8,71.8,102,52,63,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy loam,5.4,1288,26.0,85.8,35,22,107,Cassava
+Luweero,First rains (Mar-May),Sandy,5.8,698,25.0,77.0,34,32,94,Cassava
+Wakiso,Second rains (Sep-Nov),Loamy,6.3,1230,30.0,63.7,67,50,108,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,5.7,1189,29.6,84.2,68,35,100,Cassava
+Luweero,First rains (Mar-May),Loamy,6.9,694,28.0,78.5,117,33,73,Maize
+Wakiso,Second rains (Sep-Nov),Clay loam,6.1,732,23.2,69.3,82,64,59,Maize
+Mukono,Second rains (Sep-Nov),Sandy,6.3,704,27.1,62.7,50,25,86,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.0,525,21.8,72.7,43,51,90,Beans
+Wakiso,First rains (Mar-May),Sandy loam,6.0,1183,27.8,62.3,62,34,120,Sweet potatoes
+Luweero,First rains (Mar-May),Loamy,5.2,818,21.2,77.6,70,59,107,Sweet potatoes
+Mukono,First rains (Mar-May),Loamy,6.5,766,24.9,74.5,110,46,78,Maize
+Mukono,First rains (Mar-May),Loamy,6.2,927,24.9,77.7,75,49,107,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Sandy loam,6.3,473,32.2,61.1,27,36,108,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.4,524,20.8,60.1,60,59,60,Beans
+Wakiso,First rains (Mar-May),Loamy,6.4,951,29.2,74.4,83,31,75,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,6.3,601,28.8,62.7,51,37,102,Groundnuts
+Luweero,First rains (Mar-May),Clay loam,6.0,908,21.7,73.2,114,36,79,Maize
+Mukono,First rains (Mar-May),Loamy,6.4,720,23.8,69.5,135,49,48,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,6.1,424,20.2,79.9,38,58,50,Beans
+Wakiso,Second rains (Sep-Nov),Sandy,6.4,703,25.0,62.4,32,50,90,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.2,715,24.0,56.8,101,75,42,Beans
+Mukono,First rains (Mar-May),Sandy loam,5.9,1027,19.7,87.8,55,28,90,Sweet potatoes
+Mukono,First rains (Mar-May),Clay loam,7.0,658,25.7,66.6,98,45,71,Maize
+Luweero,Second rains (Sep-Nov),Sandy loam,5.9,498,24.5,60.9,32,55,115,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,7.0,932,23.9,78.8,118,40,68,Maize
+Wakiso,Second rains (Sep-Nov),Sandy loam,6.2,576,27.8,49.9,55,43,86,Groundnuts
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.9,1057,25.1,83.9,65,22,114,Cassava
+Mukono,First rains (Mar-May),Sandy loam,6.5,953,20.5,61.1,31,49,101,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,5.4,960,19.1,60.8,53,40,105,Sweet potatoes
+Mukono,Second rains (Sep-Nov),Loamy,6.5,612,16.5,75.5,62,47,92,Beans
+Luweero,Second rains (Sep-Nov),Loamy,5.3,764,23.0,77.7,67,54,103,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Sandy,5.9,665,30.5,68.8,27,40,73,Groundnuts
+Wakiso,First rains (Mar-May),Sandy,6.2,1261,31.8,81.2,42,40,89,Cassava
+Luweero,Second rains (Sep-Nov),Loamy,6.3,711,25.2,64.8,94,55,51,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,5.6,417,16.4,83.7,33,11,65,Cassava
+Wakiso,First rains (Mar-May),Sandy loam,6.3,623,19.4,47.6,28,28,77,Groundnuts
+Mukono,First rains (Mar-May),Clay loam,6.8,509,18.8,69.5,31,46,50,Beans
+Mukono,First rains (Mar-May),Sandy,5.2,488,25.9,88.5,26,16,98,Cassava
+Wakiso,Second rains (Sep-Nov),Clay loam,6.1,517,15.2,71.9,20,57,61,Beans
+Luweero,First rains (Mar-May),Sandy,5.6,919,22.3,49.3,54,41,115,Groundnuts
+Luweero,First rains (Mar-May),Sandy loam,6.4,507,24.3,59.3,22,43,74,Groundnuts
+Mukono,Second rains (Sep-Nov),Loamy,6.4,944,23.9,67.0,80,35,84,Maize
+Luweero,Second rains (Sep-Nov),Clay loam,6.0,665,24.9,79.8,89,62,44,Maize
+Mukono,Second rains (Sep-Nov),Sandy loam,6.5,918,19.9,74.9,39,37,93,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,7.1,1308,28.5,60.3,36,61,87,Beans
+Wakiso,Second rains (Sep-Nov),Sandy loam,5.1,1094,30.2,65.7,69,40,103,Cassava
+Wakiso,First rains (Mar-May),Loamy,6.3,553,28.8,74.3,42,30,89,Maize
+Mukono,First rains (Mar-May),Sandy,5.8,973,25.7,67.6,69,31,119,Cassava
+Luweero,First rains (Mar-May),Sandy loam,6.3,974,24.2,61.2,30,57,94,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Clay loam,7.3,467,31.0,64.4,20,55,100,Beans
+Luweero,Second rains (Sep-Nov),Sandy,6.4,522,31.6,47.0,48,25,77,Groundnuts
+Mukono,First rains (Mar-May),Loamy,6.1,810,24.0,66.0,57,34,95,Sweet potatoes
+Wakiso,First rains (Mar-May),Clay loam,7.3,623,29.6,63.8,39,69,108,Beans
+Wakiso,Second rains (Sep-Nov),Sandy,6.0,523,32.0,48.5,43,21,92,Groundnuts
+Mukono,First rains (Mar-May),Loamy,5.6,773,20.8,81.3,70,29,119,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Clay loam,6.2,868,23.9,79.4,117,48,58,Maize
+Luweero,First rains (Mar-May),Sandy loam,5.8,504,27.0,57.0,45,40,97,Groundnuts
+Luweero,First rains (Mar-May),Sandy,5.8,1173,30.0,74.5,68,14,104,Cassava
+Mukono,Second rains (Sep-Nov),Sandy loam,5.9,1026,19.6,63.2,70,54,120,Sweet potatoes
+Luweero,Second rains (Sep-Nov),Clay loam,6.7,935,29.1,74.7,108,36,47,Maize
+Wakiso,Second rains (Sep-Nov),Loamy,5.7,1022,21.1,75.3,55,27,93,Sweet potatoes
+Wakiso,Second rains (Sep-Nov),Loamy,6.8,1376,28.1,76.9,36,53,120,Beans
+Luweero,Second rains (Sep-Nov),Loamy,5.6,930,22.5,82.4,135,33,65,Sweet potatoes
+Wakiso,First rains (Mar-May),Loamy,7.0,644,31.0,65.4,40,45,83,Beans
+Luweero,First rains (Mar-May),Clay loam,6.9,867,27.8,74.8,100,59,49,Maize
+Wakiso,First rains (Mar-May),Sandy,6.1,1131,32.1,83.2,53,26,80,Cassava
+Luweero,Second rains (Sep-Nov),Sandy,5.4,1316,28.5,72.0,64,21,90,Cassava
+Luweero,First rains (Mar-May),Sandy,5.5,1066,28.9,69.4,43,27,91,Cassava
+Wakiso,First rains (Mar-May),Sandy loam,5.8,738,29.9,63.3,52,49,95,Sweet potatoes
+Luweero,First rains (Mar-May),Sandy loam,6.3,567,31.8,63.6,34,46,74,Groundnuts
+Luweero,Second rains (Sep-Nov),Sandy loam,5.5,761,22.9,80.7,48,25,109,Sweet potatoes
+Mukono,First rains (Mar-May),Sandy,5.3,616,20.4,82.3,37,25,60,Cassava

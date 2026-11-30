@@ -1,0 +1,236 @@
+
+========================================================================
+FILE INFORMATION
+========================================================================
+File: C:\Users\hp\Desktop\smart agri\data\simulated_crop_data.csv
+Size in bytes: 111389
+Last modified: 2026-11-08T13:12:11
+SHA-256: 441a43ef1383d305603fd3f84da2dac91d5f519625ef7fc99ee5b99c8d5e3d10
+Data records, excluding header: 1500
+Columns: 11
+Column names: ['district', 'season', 'soil_type', 'ph', 'rainfall_mm', 'temperature_c', 'humidity', 'N', 'P', 'K', 'recommended_crop']
+Drainage column present: False
+
+
+========================================================================
+COLUMN TYPES
+========================================================================
+district             object
+season               object
+soil_type            object
+ph                  float64
+rainfall_mm           int64
+temperature_c       float64
+humidity            float64
+N                     int64
+P                     int64
+K                     int64
+recommended_crop     object
+
+
+========================================================================
+MISSING AND DISTINCT VALUES
+========================================================================
+                  missing_count  missing_percent  distinct_values
+district                      0              0.0                3
+season                        0              0.0                2
+soil_type                     0              0.0                4
+ph                            0              0.0               36
+rainfall_mm                   0              0.0              714
+temperature_c                 0              0.0              181
+humidity                      0              0.0              439
+N                             0              0.0              120
+P                             0              0.0               70
+K                             0              0.0              110
+recommended_crop              0              0.0                5
+
+
+========================================================================
+DUPLICATE RECORDS
+========================================================================
+Duplicate full rows after the first occurrence: 0
+
+
+========================================================================
+CROP DISTRIBUTION
+========================================================================
+                  records  percent
+recommended_crop                  
+Maize                 661    44.07
+Cassava               573    38.20
+Beans                 157    10.47
+Sweet potatoes         78     5.20
+Groundnuts             31     2.07
+
+
+========================================================================
+IDENTICAL INPUTS WITH DIFFERENT CROP LABELS
+========================================================================
+Number of input combinations assigned more than one crop: 0
+
+
+========================================================================
+NUMERIC SUMMARY
+========================================================================
+             ph  rainfall_mm  temperature_c  humidity         N         P         K
+count  1500.000     1500.000       1500.000  1500.000  1500.000  1500.000  1500.000
+mean      6.239      775.131         26.116    72.288    77.564    44.935    64.553
+std       1.019      248.165          5.187    13.166    34.155    20.194    31.672
+min       4.500      350.000         17.000    50.000    20.000    10.000    10.000
+25%       5.400      565.000         21.700    61.100    48.000    27.000    37.000
+50%       6.200      780.000         26.200    72.300    76.000    45.000    65.000
+75%       7.200      992.000         30.500    84.000   106.000    63.000    92.000
+max       8.000     1199.000         35.000    95.000   139.000    79.000   119.000
+
+
+========================================================================
+VALUE COUNTS: district
+========================================================================
+district
+Wakiso     515
+Mukono     503
+Luweero    482
+
+
+========================================================================
+VALUE COUNTS: season
+========================================================================
+season
+Second rains (Sep-Nov)    777
+First rains (Mar-May)     723
+
+
+========================================================================
+VALUE COUNTS: soil_type
+========================================================================
+soil_type
+Sandy loam    387
+Clay loam     379
+Loamy         369
+Sandy         365
+
+
+========================================================================
+VALUE COUNTS: recommended_crop
+========================================================================
+recommended_crop
+Maize             661
+Cassava           573
+Beans             157
+Sweet potatoes     78
+Groundnuts         31
+
+
+========================================================================
+NUMERIC AVERAGES BY CROP
+========================================================================
+                     ph  rainfall_mm  temperature_c  humidity       N       P       K
+recommended_crop                                                                     
+Beans             6.214      558.395         23.112    71.206  79.389  43.828  64.796
+Cassava           5.980      901.740         27.528    72.672  76.049  45.082  64.309
+Groundnuts        6.381      614.742         31.881    73.210  78.355  41.129  60.484
+Maize             6.510      707.475         25.409    72.073  78.505  45.301  64.828
+Sweet potatoes    5.831      918.385         25.488    73.103  76.731  44.500  65.141
+
+
+========================================================================
+CROP COUNTS BY district
+========================================================================
+recommended_crop  Beans  Cassava  Groundnuts  Maize  Sweet potatoes   All
+district                                                                 
+Luweero              50      171          12    222              27   482
+Mukono               55      188          10    225              25   503
+Wakiso               52      214           9    214              26   515
+All                 157      573          31    661              78  1500
+
+
+========================================================================
+CROP COUNTS BY season
+========================================================================
+recommended_crop        Beans  Cassava  Groundnuts  Maize  Sweet potatoes   All
+season                                                                         
+First rains (Mar-May)      84      257          16    328              38   723
+Second rains (Sep-Nov)     73      316          15    333              40   777
+All                       157      573          31    661              78  1500
+
+
+========================================================================
+CROP COUNTS BY soil_type
+========================================================================
+recommended_crop  Beans  Cassava  Groundnuts  Maize  Sweet potatoes   All
+soil_type                                                                
+Clay loam             1       49           1    326               2   379
+Loamy                64      120          13    133              39   369
+Sandy                30      281           2     52               0   365
+Sandy loam           62      123          15    150              37   387
+All                 157      573          31    661              78  1500
+
+
+========================================================================
+FIRST 10 RECORDS
+========================================================================
+district                 season  soil_type  ph  rainfall_mm  temperature_c  humidity   N  P   K recommended_crop
+  Wakiso Second rains (Sep-Nov)      Sandy 5.1         1012           27.7      70.1 106 33  12          Cassava
+ Luweero  First rains (Mar-May) Sandy loam 7.0         1147           17.0      94.6  52 67  31            Beans
+  Mukono Second rains (Sep-Nov)      Sandy 5.5          870           19.5      63.1  99 24  71            Maize
+ Luweero  First rains (Mar-May) Sandy loam 5.2          787           27.7      52.1  70 16  30          Cassava
+  Mukono  First rains (Mar-May) Sandy loam 7.8         1170           31.6      63.7  72 11  93          Cassava
+  Wakiso Second rains (Sep-Nov)      Loamy 6.6         1058           20.1      67.6  69 13  11   Sweet potatoes
+ Luweero Second rains (Sep-Nov) Sandy loam 6.4          507           34.5      84.9  53 71 109            Maize
+ Luweero  First rains (Mar-May)  Clay loam 5.6          834           26.4      93.3 104 62  33            Maize
+ Luweero  First rains (Mar-May)  Clay loam 6.6          584           22.3      57.4 108 18  97            Maize
+  Mukono Second rains (Sep-Nov)  Clay loam 4.5         1043           29.7      82.8  52 14 115          Cassava
+
+
+========================================================================
+RANDOM SAMPLE OF UP TO 20 RECORDS
+========================================================================
+district                 season  soil_type  ph  rainfall_mm  temperature_c  humidity   N  P  K recommended_crop
+ Luweero Second rains (Sep-Nov)      Loamy 5.6          440           17.3      86.2  74 32 43            Beans
+  Mukono Second rains (Sep-Nov) Sandy loam 7.1          950           26.6      80.6  57 77 84          Cassava
+  Wakiso  First rains (Mar-May)      Sandy 6.0          714           26.7      81.3  66 74 38          Cassava
+  Wakiso Second rains (Sep-Nov) Sandy loam 6.8          571           19.9      57.2  24 30 80            Maize
+  Mukono  First rains (Mar-May)  Clay loam 7.0          736           29.0      87.7  33 59 29            Maize
+  Mukono Second rains (Sep-Nov)      Loamy 6.6          422           25.1      84.0  22 52 40            Beans
+  Mukono Second rains (Sep-Nov)      Sandy 7.5          600           17.0      60.1  29 65 21          Cassava
+ Luweero  First rains (Mar-May)  Clay loam 5.2          792           25.4      53.2  49 63 45            Maize
+ Luweero  First rains (Mar-May)      Loamy 5.4          507           29.3      74.0 101 49 23            Maize
+  Mukono Second rains (Sep-Nov) Sandy loam 4.7          541           19.4      67.9 103 33 98            Maize
+  Mukono  First rains (Mar-May)  Clay loam 6.5          852           29.9      83.5  49 40 51            Maize
+ Luweero  First rains (Mar-May)      Loamy 6.3          924           34.3      61.4  29 30 38          Cassava
+  Mukono Second rains (Sep-Nov)      Loamy 8.0          541           28.9      77.4 139 66 49            Maize
+ Luweero Second rains (Sep-Nov) Sandy loam 5.2          795           27.0      83.4 120 25 78   Sweet potatoes
+  Mukono  First rains (Mar-May)  Clay loam 5.3          920           28.1      66.1  91 48 35          Cassava
+  Mukono  First rains (Mar-May)      Loamy 6.7          357           17.6      88.3 108 72 51            Beans
+ Luweero  First rains (Mar-May)      Loamy 5.0          823           22.7      67.7  47 26 96   Sweet potatoes
+  Wakiso Second rains (Sep-Nov) Sandy loam 5.6          627           18.3      65.7  69 45 17            Maize
+  Mukono Second rains (Sep-Nov)      Loamy 6.9          994           17.3      59.3  63 38 68            Beans
+  Mukono  First rains (Mar-May)  Clay loam 5.7         1141           32.5      69.3  32 32 98          Cassava
+
+
+========================================================================
+LAST 10 RECORDS
+========================================================================
+district                 season  soil_type  ph  rainfall_mm  temperature_c  humidity   N  P   K recommended_crop
+ Luweero Second rains (Sep-Nov)      Loamy 4.6          689           34.7      54.5  39 37  23          Cassava
+ Luweero  First rains (Mar-May)      Loamy 5.0          823           22.7      67.7  47 26  96   Sweet potatoes
+  Mukono  First rains (Mar-May) Sandy loam 5.2         1078           18.1      59.7  60 69  86          Cassava
+ Luweero Second rains (Sep-Nov)  Clay loam 6.6          967           22.7      87.3  34 45 101            Maize
+  Wakiso Second rains (Sep-Nov)      Sandy 6.5          490           24.2      65.5  29 54  93            Beans
+  Mukono Second rains (Sep-Nov)      Sandy 6.9         1172           31.4      56.1 124 39  60          Cassava
+  Mukono Second rains (Sep-Nov) Sandy loam 6.1          942           35.0      64.6  34 45  56          Cassava
+ Luweero Second rains (Sep-Nov)  Clay loam 4.9         1156           25.8      72.6  42 52  64          Cassava
+ Luweero Second rains (Sep-Nov) Sandy loam 5.8          687           20.1      67.0  90 45  38            Beans
+  Wakiso  First rains (Mar-May)      Sandy 5.9          952           26.1      86.2  69 74  91          Cassava
+
+
+========================================================================
+MATCHING DATASET FILES INSIDE THIS PROJECT
+========================================================================
+data\simulated_crop_data.csv
+
+
+========================================================================
+INTERPRETATION LIMITS
+========================================================================
+This report describes the current CSV only. It cannot prove which script version generated it, whether it changed after model training, or whether its crop labels are agronomically valid.
